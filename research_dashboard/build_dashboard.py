@@ -4,11 +4,12 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-BASELINES = ROOT / "benchmarking/results/char-ngram-mask202/metrics.csv"
-PAIRED = ROOT / "benchmarking/results/char-ngram-mask202/paired_comparison.csv"
-METRICS = ROOT / "benchmarking/results/metric_audit_all_cells.csv"
+BASELINES = ROOT / "benchmarking/results/char-ngram-mask202-c12da13/metrics.csv"
+PAIRED = ROOT / "benchmarking/results/char-ngram-mask202-c12da13/paired_comparison.csv"
+RECORDS = ROOT / "benchmarking/results/char-ngram-mask202-c12da13/record_macro_metrics.csv"
+METRICS = ROOT / "benchmarking/results/metric-audit-c12da13/metrics.csv"
 V2_SANITY = ROOT / "benchmarking/results/v2-sanity-reproduction/metrics.csv"
-CONFIG = ROOT / "benchmarking/configs/char-ngram-mask202.json"
+CONFIG = ROOT / "benchmarking/configs/char-ngram-mask202-c12da13.json"
 OUT = ROOT / "research_dashboard/index.html"
 
 
@@ -28,6 +29,7 @@ def table(data, columns):
 def main():
     baseline = rows(BASELINES)
     paired = rows(PAIRED)
+    record_metrics = rows(RECORDS)
     metrics = rows(METRICS)
     sanity = rows(V2_SANITY)
     config = __import__("json").loads(CONFIG.read_text(encoding="utf-8")) if CONFIG.exists() else {}
@@ -43,6 +45,7 @@ def main():
     html_doc += table(baseline, [("Method", "model"), ("Source", "source_corpus"), ("Correct", "correct"), ("Positions", "positions"), ("Accuracy", "micro_accuracy")])
     html_doc += "<h2>Paired correctness outcomes versus saved BharatDLM</h2>"
     html_doc += table(paired, [("Method", "model"), ("Source", "source_corpus"), ("Positions", "positions"), ("Baseline accuracy", "baseline_accuracy"), ("BharatDLM accuracy", "bharatdlm_accuracy"), ("Difference", "paired_difference"), ("Baseline only correct", "baseline_only_correct"), ("BharatDLM only correct", "bharatdlm_only_correct")])
+    html_doc += "<h2>Record-macro paired metrics</h2>" + table([r for r in record_metrics if r.get("source_corpus") == "ALL"], [("Method", "model"), ("Records", "records"), ("Positions", "positions"), ("Micro accuracy", "micro_accuracy"), ("Record macro", "record_macro_accuracy"), ("Source macro", "source_macro_accuracy"), ("BharatDLM record macro", "bharatdlm_record_macro_accuracy")])
     html_doc += "<h2>Script-wise character restoration</h2>" + table(script_rows, [("Method", "model"), ("Script", "script"), ("Correct", "correct"), ("Positions", "positions"), ("Accuracy", "accuracy")])
     html_doc += "<h2>Saved v2 training-seed breakdown</h2>" + table([r for r in sanity if not r.get("source_corpus")], [("Seed", "training_seed"), ("Model", "model"), ("Correct", "correct"), ("Positions", "positions"), ("Micro", "micro_accuracy"), ("Record macro", "record_macro_accuracy")])
     html_doc += "<h2>Confidence metric audit</h2><p>Showing saved per-cell baseline rows. This table keeps training and mask cells separate.</p>"

@@ -1,5 +1,6 @@
 import argparse
 import csv
+import json
 import math
 import subprocess
 from collections import Counter, defaultdict
@@ -113,15 +114,16 @@ def read_zstd_csv(path):
             raise RuntimeError(f"zstd failed: {path}")
 
 
-def evaluate(manifest_path, mask_path, output_path, mask_seed=202, position_path=None):
+def evaluate(manifest_path, mask_path, output_path, mask_seed=202, position_path=None, alpha_map=None, default_alpha=0.1):
     manifest = load_manifest(manifest_path)
     train = [r for r in manifest if r["split"] == "train"]
     test = {r["row_id"]: r for r in manifest if r["split"] == "test"}
     if not train or len(test) != 1686:
         raise ValueError(f"unexpected split counts: train={len(train)} test={len(test)}")
-    models = {f"char_{n}gram": CharacterNGram(n).fit(r["text"] for r in train) for n in (1, 2, 3, 5)}
     train_texts = [r["text"] for r in train]
-    models.update({f"char_{n}gram_bidir": BidirectionalCharacterNGram(n).fit(train_texts) for n in (2, 3, 5)})
+    alpha_map = alpha_map or {}
+    models = {f"char_{n}gram": CharacterNGram(n, alpha_map.get(f"char_{n}gram", default_alpha)).fit(train_texts) for n in (1, 2, 3, 5)}
+    models.update({f"char_{n}gram_bidir": BidirectionalCharacterNGram(n, alpha_map.get(f"char_{n}gram_bidir", default_alpha)).fit(train_texts) for n in (2, 3, 5)})
     models["majority_character"] = CharacterNGram(1).fit(r["text"] for r in train)
     models["always_space"] = None
     totals = defaultdict(lambda: [0, 0])
@@ -187,8 +189,11 @@ def main():
     p.add_argument("--output", required=True)
     p.add_argument("--mask-seed", type=int, default=202)
     p.add_argument("--position-results")
+    p.add_argument("--alpha-map")
+    p.add_argument("--alpha", type=float, default=0.1)
     a = p.parse_args()
-    evaluate(a.manifest, a.mask_manifest, a.output, a.mask_seed, a.position_results)
+    alpha_map = json.load(open(a.alpha_map, encoding="utf-8")) if a.alpha_map else None
+    evaluate(a.manifest, a.mask_manifest, a.output, a.mask_seed, a.position_results, alpha_map, a.alpha)
 
 
 if __name__ == "__main__":

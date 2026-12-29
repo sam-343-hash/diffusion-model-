@@ -2,19 +2,19 @@
 
 Experiment `char-ngram-mask202-foundation-001` fits all counts on the corrected 30,338-record training split and evaluates the frozen mask-202 positions from 1,686 test records. All methods have identical 47,193 `(record_id, position)` targets. The manifest SHA-256 is `08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77`.
 
-| Method | Correct / positions | Micro accuracy |
-|---|---:|---:|
-| Always space | 8,342 / 47,193 | 17.676% |
-| Character unigram / majority | 8,342 / 47,193 | 17.676% |
-| Character bigram | 10,174 / 47,193 | 21.558% |
-| Character trigram | 11,443 / 47,193 | 24.247% |
-| Character 5-gram | 12,278 / 47,193 | 26.017% |
-| Bidirectional character bigram | 12,418 / 47,193 | 26.313% |
-| Bidirectional character trigram | 14,879 / 47,193 | 31.528% |
-| Bidirectional character 5-gram | 15,879 / 47,193 | 33.647% |
-| Saved BharatDLM baseline, first-commit correctness | 8,601 / 47,193 | 18.225% |
+| Method | Correct / positions | Micro accuracy | Record macro | Source macro |
+|---|---:|---:|---:|---:|
+| Always space | 8,342 / 47,193 | 17.676% | 17.463% | 17.327% |
+| Character unigram / majority | 8,342 / 47,193 | 17.676% | 17.463% | 17.327% |
+| Character bigram | 10,174 / 47,193 | 21.558% | 21.469% | 21.237% |
+| Character trigram | 11,443 / 47,193 | 24.247% | 24.256% | 24.037% |
+| Character 5-gram | 12,278 / 47,193 | 26.017% | 26.179% | 25.939% |
+| Bidirectional character bigram | 12,418 / 47,193 | 26.313% | 26.252% | 25.840% |
+| Bidirectional character trigram | 14,879 / 47,193 | 31.528% | 31.675% | 31.275% |
+| Bidirectional character 5-gram | 15,879 / 47,193 | 33.647% | 33.940% | 33.525% |
+| Saved BharatDLM baseline, first-commit correctness | 8,601 / 47,193 | 18.225% | 18.095% | 18.033% |
 
-Per-source paired counts and discordances are in `benchmarking/results/char-ngram-mask202/paired_comparison.csv`; exact baseline predictions and target positions are in `metrics_predictions.csv`. Training-view vocabulary (271 observed codepoints) is saved with a SHA-256 in `vocabulary.json`. Bidirectional n-grams combine alpha-smoothed left/right conditionals as `log P(c|left) + log P(c|right) - log P(c)`; this product-of-experts approximation is not a normalized joint model. The saved BharatDLM position file gives only `first_correct`, not the predicted character. Accordingly, the pair file compares correctness outcomes at the same position, not exact output strings. No inferential p-values are reported because positions cluster within records and source groups and this is one mask seed.
+Per-source paired counts and discordances are in `benchmarking/results/char-ngram-mask202-c12da13/paired_comparison.csv`; per-record macro results are in `record_macro_metrics.csv`; exact baseline predictions and target positions are in `metrics_predictions.csv`. Training-view vocabulary (271 observed codepoints) is saved with a SHA-256 in `vocabulary.json`. Bidirectional n-grams combine alpha-smoothed left/right conditionals as `log P(c|left) + log P(c|right) - log P(c)`; this product-of-experts approximation is not a normalized joint model. The saved BharatDLM position file gives only `first_correct`, not the predicted character. Accordingly, the pair file compares correctness outcomes at the same position, not exact output strings. No inferential p-values are reported because positions cluster within records and source groups and this is one mask seed.
 
 This result is exploratory on the already-inspected test split. Smoothing and orders were fixed in source rather than tuned on test; dev tuning has not yet been done. The models have not been evaluated across the full mask/training-seed design or a new confirmatory test set. The observed gap is a reason to strengthen baselines and protocol, not a claim of general superiority.
 
