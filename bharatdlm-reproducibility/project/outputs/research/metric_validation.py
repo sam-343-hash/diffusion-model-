@@ -5,13 +5,20 @@ import subprocess
 from collections import defaultdict
 from pathlib import Path
 
-from sklearn.metrics import roc_auc_score
+from sklearn.metrics import average_precision_score, roc_auc_score
 
 
 def auc(scores, labels):
     if len(set(labels)) < 2:
         return float("nan")
     return float(roc_auc_score(labels, scores))
+
+
+def error_detection_metrics(confidence, correct):
+    errors = [1 - label for label in correct]
+    error_score = [1.0 - score for score in confidence]
+    return auc(error_score, errors), (float(average_precision_score(errors, error_score))
+                                      if sum(errors) else float("nan"))
 
 
 def decile_accuracy(scores, labels, lowest):
@@ -63,11 +70,17 @@ def recompute(results_dir, output_csv, bins=10):
             group["y"].append(int(row["first_correct"]))
         for method, g in sorted(groups.items()):
             ece, brier, nonempty = calibration(g["p"], g["y"], bins)
+            p_error_auc, p_error_ap = error_detection_metrics(g["p"], g["y"])
+            h_error_auc, h_error_ap = error_detection_metrics(g["h"], g["y"])
             low = decile_accuracy(g["p"], g["y"], True)
             high = decile_accuracy(g["p"], g["y"], False)
             rows.append({"cell": path.parent.name, "method": method, "positions": len(g["y"]),
                          "top1_probability_auroc": auc(g["p"], g["y"]),
                          "normalized_entropy_confidence_auroc": auc(g["h"], g["y"]),
+                         "top1_error_detection_auroc": p_error_auc,
+                         "top1_error_detection_pr_auc": p_error_ap,
+                         "entropy_error_detection_auroc": h_error_auc,
+                         "entropy_error_detection_pr_auc": h_error_ap,
                          "lowest_confidence_decile_accuracy": low,
                          "highest_confidence_decile_accuracy": high,
                          "top1_probability_ece_10_equal_width": ece,

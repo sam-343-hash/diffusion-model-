@@ -1,6 +1,6 @@
 import unittest
 
-from metric_validation import auc, calibration, decile_accuracy
+from metric_validation import auc, calibration, decile_accuracy, error_detection_metrics
 
 
 class MetricValidationTests(unittest.TestCase):
@@ -19,6 +19,16 @@ class MetricValidationTests(unittest.TestCase):
         self.assertAlmostEqual(ece, 0.1)
         self.assertAlmostEqual(brier, 0.01)
         self.assertEqual(sum(row[1] for row in entries), 2)
+
+    def test_error_scores_and_labels_are_both_inverted(self):
+        area, ap = error_detection_metrics([0.9, 0.8, 0.2, 0.1], [1, 0, 1, 0])
+        self.assertAlmostEqual(area, 0.75)
+        self.assertAlmostEqual(ap, 0.8333333333333333)
+
+    def test_error_detection_handles_empty_positive_class(self):
+        area, ap = error_detection_metrics([0.2, 0.8], [1, 1])
+        self.assertTrue(__import__("math").isnan(area))
+        self.assertTrue(__import__("math").isnan(ap))
 
 
 if __name__ == "__main__":
