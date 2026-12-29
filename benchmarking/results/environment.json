@@ -1,0 +1,20 @@
+{
+  "architecture": "ARM64 Apple Silicon",
+  "python": "3.14.6",
+  "pytorch": "unavailable: ModuleNotFoundError",
+  "cuda": "not queried because PyTorch is unavailable",
+  "mps": "not queried because PyTorch is unavailable",
+  "free_disk_at_inspection": "21 GiB",
+  "baseline_run": {
+    "device": "CPU",
+    "wall_seconds": 152.59,
+    "user_cpu_seconds": 150.37,
+    "source_commit": "c12da1374f6b056fe8cb50c6e72edd2354999455"
+  },
+  "confidence_metric_recompute": {
+    "wall_seconds": 101.82,
+    "cells": 15,
+    "method_cells": 375,
+    "source_commit": "c12da1374f6b056fe8cb50c6e72edd2354999455"
+  }
+}

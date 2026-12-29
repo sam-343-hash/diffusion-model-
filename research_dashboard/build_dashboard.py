@@ -4,12 +4,12 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-BASELINES = ROOT / "benchmarking/results/char-ngram-mask202-c12da13/metrics.csv"
-PAIRED = ROOT / "benchmarking/results/char-ngram-mask202-c12da13/paired_comparison.csv"
-RECORDS = ROOT / "benchmarking/results/char-ngram-mask202-c12da13/record_macro_metrics.csv"
+BASELINES = ROOT / "benchmarking/results/char-ngram-mask202-tuned-6f039d8/metrics.csv"
+PAIRED = ROOT / "benchmarking/results/char-ngram-mask202-tuned-6f039d8/paired_comparison.csv"
+RECORDS = ROOT / "benchmarking/results/char-ngram-mask202-tuned-6f039d8/record_macro_metrics.csv"
 METRICS = ROOT / "benchmarking/results/metric-audit-c12da13/metrics.csv"
 V2_SANITY = ROOT / "benchmarking/results/v2-sanity-reproduction/metrics.csv"
-CONFIG = ROOT / "benchmarking/configs/char-ngram-mask202-c12da13.json"
+CONFIG = ROOT / "benchmarking/configs/char-ngram-mask202-tuned-6f039d8.json"
 OUT = ROOT / "research_dashboard/index.html"
 
 

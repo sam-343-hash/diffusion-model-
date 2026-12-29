@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/private/tmp/bharatdlm-worktrees/research-benchmark-foundation/benchmarking/scripts/tune_char_ngrams.py", line 7, in <module>
+    from character_baselines import BidirectionalCharacterNGram, CharacterNGram, MASK, load_manifest, read_zstd_csv
+ModuleNotFoundError: No module named 'character_baselines'
+real 0.08
+user 0.03
+sys 0.01
