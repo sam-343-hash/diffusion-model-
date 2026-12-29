@@ -4,6 +4,8 @@
 
 Every row in a position-results file represents an originally masked test position; `first_correct=1` means the first committed predicted character equals the held-out character. This is the positive class for correctness detection. The field is not a visible-position label. We verify unique `(record_id, position, method, training_seed, mask_seed)` keys and common baseline/method position sets in the existing audit. The new metric script reads only these masked-position rows.
 
+I found no label-orientation bug in the independent audit: it uses `first_correct` as the positive class with normalized entropy confidence. The discrepancy is that the production function uses top-1 probability while the independent calculation uses entropy confidence, not that the independent labels were reversed.
+
 `first_probability` is the predicted top-1 class probability. `first_entropy_confidence` is normalized entropy confidence, where higher means a sharper predictive distribution. For correctness AUROC, each is scored against `first_correct`. For error detection, use label `1-first_correct` and score `1-confidence`; inverting labels without inverting score would be wrong. Ties receive half-credit through ROC AUC. A one-class target returns N/A. Error PR-AUC uses average precision with the error class positive and the inverted confidence score.
 
 ## Results and conventions
