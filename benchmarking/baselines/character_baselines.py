@@ -98,6 +98,18 @@ class BidirectionalCharacterNGram:
                     + math.log(self.right.probability(right_context, ch)) - math.log(p0))
         return max(self.alphabet, key=lambda ch: (score(ch), -ord(ch)))
 
+
+def load_alpha_map(path):
+    data = json.loads(Path(path).read_text(encoding="utf-8"))
+    if isinstance(data, dict) and "selected_alpha_by_model" in data:
+        data = data["selected_alpha_by_model"]
+    expected = {f"char_{n}gram" for n in (1, 2, 3, 5)} | {f"char_{n}gram_bidir" for n in (2, 3, 5)}
+    if not isinstance(data, dict) or expected - data.keys():
+        raise ValueError("alpha map missing required model keys")
+    if any(not isinstance(value, (int, float)) or value <= 0 for value in data.values()):
+        raise ValueError("all alpha values must be positive numbers")
+    return data
+
 def load_manifest(path):
     with open(path, newline="", encoding="utf-8") as stream:
         return list(csv.DictReader(stream))
@@ -192,7 +204,7 @@ def main():
     p.add_argument("--alpha-map")
     p.add_argument("--alpha", type=float, default=0.1)
     a = p.parse_args()
-    alpha_map = json.load(open(a.alpha_map, encoding="utf-8")) if a.alpha_map else None
+    alpha_map = load_alpha_map(a.alpha_map) if a.alpha_map else None
     evaluate(a.manifest, a.mask_manifest, a.output, a.mask_seed, a.position_results, alpha_map, a.alpha)
 
 
