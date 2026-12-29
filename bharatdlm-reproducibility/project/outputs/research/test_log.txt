@@ -1,0 +1,13 @@
+test_bigram_backs_off_when_context_is_masked (test_character_baselines.CharacterBaselineTests.test_bigram_backs_off_when_context_is_masked) ... ok
+test_context_prediction_uses_training_counts (test_character_baselines.CharacterBaselineTests.test_context_prediction_uses_training_counts) ... ok
+test_empty_training_is_rejected (test_character_baselines.CharacterBaselineTests.test_empty_training_is_rejected) ... ok
+test_unigram_uses_training_only_and_smoothing (test_character_baselines.CharacterBaselineTests.test_unigram_uses_training_only_and_smoothing) ... ok
+test_auc_ties_use_half_credit (test_metric_validation.MetricValidationTests.test_auc_ties_use_half_credit) ... ok
+test_auroc_is_undefined_for_one_class (test_metric_validation.MetricValidationTests.test_auroc_is_undefined_for_one_class) ... ok
+test_deciles_have_deterministic_tie_order (test_metric_validation.MetricValidationTests.test_deciles_have_deterministic_tie_order) ... ok
+test_ece_and_brier_correctness_target (test_metric_validation.MetricValidationTests.test_ece_and_brier_correctness_target) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.013s
+
+OK
