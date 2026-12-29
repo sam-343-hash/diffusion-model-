@@ -1,9 +1,11 @@
 import argparse
 import csv
 import json
+import sys
 from collections import defaultdict
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "baselines"))
 from character_baselines import BidirectionalCharacterNGram, CharacterNGram, MASK, load_manifest, read_zstd_csv
 
 
