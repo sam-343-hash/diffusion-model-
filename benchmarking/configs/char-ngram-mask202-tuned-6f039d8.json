@@ -28,7 +28,7 @@
   "status": "completed",
   "vocabulary_file": "benchmarking/results/char-ngram-mask202-tuned-6f039d8/vocabulary.json",
   "vocabulary_size": 271,
-  "count_fit_and_evaluation_runtime_seconds": 152.59,
+  "count_fit_and_evaluation_runtime_seconds": 152.14,
   "normalization": "source-macro is unweighted mean of PHINC and IndicCorpV2 position accuracy; micro is pooled positions",
   "bidirectional": "log P(character|left) + log P(character|right) - log P(character), alpha-smoothed; naive product-of-experts proxy",
   "output_dir": "benchmarking/results/char-ngram-mask202-tuned-6f039d8",
