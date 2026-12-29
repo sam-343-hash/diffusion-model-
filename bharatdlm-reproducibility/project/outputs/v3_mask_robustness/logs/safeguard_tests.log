@@ -1,0 +1,19 @@
+test_dev_grid_is_explicitly_dev_only (test_manifest.ManifestWorkflowTests.test_dev_grid_is_explicitly_dev_only) ... ok
+test_effective_model_views_cannot_cross_splits (test_manifest.ManifestWorkflowTests.test_effective_model_views_cannot_cross_splits) ... ok
+test_manifest_hash_is_checkpoint_bound (test_manifest.ManifestWorkflowTests.test_manifest_hash_is_checkpoint_bound) ... ok
+test_parent_group_collision_is_rejected (test_manifest.ManifestWorkflowTests.test_parent_group_collision_is_rejected) ... ok
+test_parent_groups_cannot_cross_splits (test_manifest.ManifestWorkflowTests.test_parent_groups_cannot_cross_splits) ... ok
+test_prepared_manifest_integrity_and_split_disjointness (test_manifest.ManifestWorkflowTests.test_prepared_manifest_integrity_and_split_disjointness) ... ok
+test_real_benchmark_cannot_fall_back_to_legacy_split (test_manifest.ManifestWorkflowTests.test_real_benchmark_cannot_fall_back_to_legacy_split) ... ok
+test_test_content_cannot_change_train_dev_selection_data (test_manifest.ManifestWorkflowTests.test_test_content_cannot_change_train_dev_selection_data) ... ok
+test_test_records_are_selected_only_for_test_mode (test_manifest.ManifestWorkflowTests.test_test_records_are_selected_only_for_test_mode) ... ok
+test_vocabulary_uses_train_only_and_unknown_characters_map_to_unk (test_manifest.ManifestWorkflowTests.test_vocabulary_uses_train_only_and_unknown_characters_map_to_unk) ... ok
+test_budget_below_two_fails_instead_of_idle_padding (test_mc_dropout.MCDropoutControlTests.test_budget_below_two_fails_instead_of_idle_padding) ... ok
+test_exact_budget_output_context_no_remask_and_dropout_restore (test_mc_dropout.MCDropoutControlTests.test_exact_budget_output_context_no_remask_and_dropout_restore) ... ok
+test_record_id_mask_generation_is_order_independent (test_mc_dropout.MCDropoutControlTests.test_record_id_mask_generation_is_order_independent) ... ok
+test_seeded_mc_dropout_is_deterministic (test_mc_dropout.MCDropoutControlTests.test_seeded_mc_dropout_is_deterministic) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 4.656s
+
+OK

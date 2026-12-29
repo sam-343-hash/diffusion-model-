@@ -1,0 +1,90 @@
+wrote synthetic template corpus with 1980 lines; it only tests the pipeline and says nothing about Hindi
+device=cpu parameters=0.11M vocabulary=59
+python=3.14.6 torch=2.14.1
+lines: raw=1980 unique=1980 train=1881 dev=99 test=0
+step 1 train_weighted_loss 4.2606 lr 6.00e-05 elapsed 0s
+step 20 train_weighted_loss 3.6546 lr 2.74e-04 elapsed 0s
+step 30 val_weighted_loss 3.6086 val_masked_cross_entropy 3.6539 val_masked_accuracy 0.1722
+saved best checkpoint to outputs/v2/logs/smoke/smoke_dlm.pt
+step 40 train_weighted_loss 3.7213 lr 1.23e-04 elapsed 1s
+step 60 train_weighted_loss 3.2303 lr 3.00e-05 elapsed 1s
+step 60 val_weighted_loss 3.5126 val_masked_cross_entropy 3.5599 val_masked_accuracy 0.1765
+saved best checkpoint to outputs/v2/logs/smoke/smoke_dlm.pt
+training_wall_seconds=0.832 peak_rss_bytes=318062592
+device=cpu checkpoint_step=60 eval_split=dev examples=99
+val_weighted_loss 3.6035
+val_masked_cross_entropy 3.5703
+val_masked_accuracy 0.1685
+weighted loss is a single-draw Monte Carlo estimate with mask rate truncated to [min_mask_rate, 1]; it is not a published-comparable perplexity
+     a  a      a aa      [network_calls=32 remasked_positions=43]
+     a  a      a aa      [network_calls=32 remasked_positions=43]
+device=cpu items=12 dropped_short=0 scripts={'devanagari': 7, 'roman': 4, 'mixed': 1} seeds=[0]
+script labels come from character ranges only; the roman group cannot separate English from Hinglish
+wrote 12 rows to outputs/v2/logs/smoke/smoke_mask_manifest.csv
+wrote 120 rows to outputs/v2/logs/smoke/smoke_item_results.csv
+wrote 1210 rows to outputs/v2/logs/smoke/smoke_position_results.csv
+wrote 120 rows to outputs/v2/logs/smoke/smoke_compute_matching.csv
+wrote 40 rows to outputs/v2/logs/smoke/smoke_summary.csv
+wrote 10 rows to outputs/v2/logs/smoke/smoke_source_summary.csv
+wrote 11 rows to outputs/v2/logs/smoke/smoke_comparisons.csv
+wrote 10 rows to outputs/v2/logs/smoke/smoke_confidence_analysis.csv
+wrote 50 rows to outputs/v2/logs/smoke/smoke_confidence_bins.csv
+wrote 93 rows to outputs/v2/logs/smoke/smoke_confidence_by_step.csv
+
+summary (script=all)
+baseline                                         final_acc=0.2147 first_acc=0.2147 calls=7.6667 remasked=0.0000 flips=0.0000 idle=0.0000 call_mismatch=n/a
+cgr_token_probed                                 final_acc=0.2147 first_acc=0.2147 calls=23.6667 remasked=17.2500 flips=0.0000 idle=0.0000 call_mismatch=n/a
+cgr_token_stored                                 final_acc=0.2147 first_acc=0.2147 calls=15.5000 remasked=19.3333 flips=0.0000 idle=0.0000 call_mismatch=n/a
+cgr_word_stored                                  final_acc=0.2147 first_acc=0.2147 calls=9.6667 remasked=2.4167 flips=0.0000 idle=0.0000 call_mismatch=n/a
+compute_matched__cgr_token_probed                final_acc=0.2147 first_acc=0.2147 calls=23.6667 remasked=0.0000 flips=0.0000 idle=13.5833 call_mismatch=0.0000
+compute_matched__cgr_token_stored                final_acc=0.2147 first_acc=0.2147 calls=15.5000 remasked=0.0000 flips=0.0000 idle=5.4167 call_mismatch=0.0000
+compute_matched__cgr_word_stored                 final_acc=0.2147 first_acc=0.2147 calls=9.6667 remasked=0.0000 flips=0.0000 idle=0.5000 call_mismatch=0.0000
+random_matched__cgr_token_probed                 final_acc=0.2147 first_acc=0.2147 calls=15.6667 remasked=17.2500 flips=0.1667 idle=0.0000 call_mismatch=-8.0000
+random_matched__cgr_token_stored                 final_acc=0.2147 first_acc=0.2147 calls=15.5000 remasked=19.3333 flips=0.0000 idle=0.0000 call_mismatch=0.0000
+random_matched__cgr_word_stored                  final_acc=0.2147 first_acc=0.2147 calls=9.6667 remasked=2.4167 flips=0.0000 idle=0.0000 call_mismatch=0.0000
+
+compute-matched controls: 8 of 36 runs matched through the decoding schedule alone, 28 needed idle forward passes (outputs discarded) to reach the CGR call count
+
+H-A confidence analysis (script=all, first-commit probability vs first-commit correctness)
+baseline                                         n=121 acc=0.2149 lowest10%=0.2308 rest=0.2130 auroc=0.5267
+cgr_token_stored                                 n=121 acc=0.2149 lowest10%=0.2308 rest=0.2130 auroc=0.5247
+random_matched__cgr_token_stored                 n=121 acc=0.2149 lowest10%=0.2308 rest=0.2130 auroc=0.5247
+compute_matched__cgr_token_stored                n=121 acc=0.2149 lowest10%=0.2308 rest=0.2130 auroc=0.5296
+cgr_word_stored                                  n=121 acc=0.2149 lowest10%=0.2308 rest=0.2130 auroc=0.5267
+random_matched__cgr_word_stored                  n=121 acc=0.2149 lowest10%=0.2308 rest=0.2130 auroc=0.5267
+compute_matched__cgr_word_stored                 n=121 acc=0.2149 lowest10%=0.2308 rest=0.2130 auroc=0.5283
+cgr_token_probed                                 n=121 acc=0.2149 lowest10%=0.2308 rest=0.2130 auroc=0.5247
+random_matched__cgr_token_probed                 n=121 acc=0.2149 lowest10%=0.2308 rest=0.2130 auroc=0.5251
+compute_matched__cgr_token_probed                n=121 acc=0.2149 lowest10%=0.2308 rest=0.2130 auroc=0.5296
+
+paired comparisons (script=all, candidate minus reference, bootstrap 95% interval over items)
+cgr_token_stored vs baseline [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_token_stored vs random_matched__cgr_token_stored [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_token_stored vs compute_matched__cgr_token_stored [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_word_stored vs baseline [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_word_stored vs random_matched__cgr_word_stored [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_word_stored vs compute_matched__cgr_word_stored [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_word_stored vs cgr_token_stored [oov_excess] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_word_stored vs cgr_token_stored [invalid_mark_excess] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_token_probed vs baseline [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_token_probed vs random_matched__cgr_token_probed [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_token_probed vs compute_matched__cgr_token_probed [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+
+note: seeds change masks and random-control draws only; one trained model is evaluated, so intervals do not cover training variance
+benchmark_wall_seconds=0.943 peak_rss_bytes=318062592
+baseline-equivalence and termination checks passed
+wrote 72 rows to outputs/v2/logs/smoke/smoke_compute_matching.csv
+compute matching: 72 CGR/control pairs, tolerance 0 network calls, 16 matched by schedule, 56 needed idle padding, 56 would have been under-matched by configured steps alone
+  item 0 aggressive_token_stored      generated=13  cgr_calls=24  control_steps=13  control_calls=24  idle=11  steps_only_calls=13  mode=padded_idle
+  item 0 aggressive_word_stored       generated=13  cgr_calls=10  control_steps=10  control_calls=10  idle=0   steps_only_calls=10  mode=scheduled
+  item 0 aggressive_token_entropy     generated=13  cgr_calls=24  control_steps=13  control_calls=24  idle=11  steps_only_calls=13  mode=padded_idle
+  item 0 aggressive_token_probed      generated=13  cgr_calls=31  control_steps=13  control_calls=31  idle=18  steps_only_calls=13  mode=padded_idle
+  item 0 aggressive_word_probed       generated=13  cgr_calls=12  control_steps=12  control_calls=12  idle=0   steps_only_calls=12  mode=scheduled
+  item 0 aggressive_word_probed_joint generated=13  cgr_calls=12  control_steps=12  control_calls=12  idle=0   steps_only_calls=12  mode=scheduled
+  item 0 moderate_token_stored        generated=13  cgr_calls=16  control_steps=13  control_calls=16  idle=3   steps_only_calls=13  mode=padded_idle
+  item 0 moderate_word_stored         generated=13  cgr_calls=10  control_steps=10  control_calls=10  idle=0   steps_only_calls=10  mode=scheduled
+  item 0 moderate_token_entropy       generated=13  cgr_calls=16  control_steps=13  control_calls=16  idle=3   steps_only_calls=13  mode=padded_idle
+  item 0 moderate_token_probed        generated=13  cgr_calls=24  control_steps=13  control_calls=24  idle=11  steps_only_calls=13  mode=padded_idle
+  item 0 moderate_word_probed         generated=13  cgr_calls=12  control_steps=12  control_calls=12  idle=0   steps_only_calls=12  mode=scheduled
+  item 0 moderate_word_probed_joint   generated=13  cgr_calls=12  control_steps=12  control_calls=12  idle=0   steps_only_calls=12  mode=scheduled
+smoke test passed

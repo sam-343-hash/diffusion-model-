@@ -1,0 +1,127 @@
+{
+  "manifest_path": "/Users/samarthdubey/Documents/Codex/2026-10-11/i-am-conducting-research-on-bharatdlm/outputs/v3_mask_robustness/data/group_modelview_v2_manifest.csv",
+  "manifest_sha256": "08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77",
+  "record_counts": {
+    "train": 30338,
+    "test": 1686,
+    "dev": 1686
+  },
+  "source_counts": {
+    "IndicCorpV2:dev": 1000,
+    "IndicCorpV2:test": 1000,
+    "IndicCorpV2:train": 17995,
+    "PHINC:dev": 686,
+    "PHINC:test": 686,
+    "PHINC:train": 12343
+  },
+  "parent_groups": 20928,
+  "parent_group_cross_split_collisions": 0,
+  "full_text_cross_split_collisions": 0,
+  "nfc_first64_model_view_cross_split_collisions": 0,
+  "checkpoint_audits": {
+    "13": {
+      "path": "/Users/samarthdubey/Documents/Codex/2026-10-11/i-am-conducting-research-on-bharatdlm/outputs/v3_mask_robustness/models/seed13.pt",
+      "sha256": "6978cb79b0ef9154e16271e74cdaff35ed3d0191552fecbac7e96ff4ec08adba",
+      "manifest_sha256": "08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77",
+      "split_counts": {
+        "train": 30338,
+        "dev": 1686,
+        "test": 1686
+      },
+      "split_digests": {
+        "train": "79a0fb00464a7db4d5e6580ec2ec79987f4e2d46a39092854912056654fa8cb1",
+        "dev": "be9476ea2714c0e0fc82b8a0ddaed1f89e5dceabcb07ee141d5509672fa08a68",
+        "test": "5714d8c2e31930a62601c18009b0a22dcc15402b016b1ad6a84b221c91bfd61d"
+      },
+      "source_group_digests": {
+        "IndicCorpV2:train": "0affd0531c13d1e071ee0188d05561eea8331f6cbd32c4567290af45a26b00ed",
+        "IndicCorpV2:test": "2826030ea1503814997bcad4d3f948563b7e28458addc241edee92e734e73d4d",
+        "IndicCorpV2:dev": "61878222ee03337551392fc224d22f7bda30d93fbced8adc114404f79e93c64b",
+        "PHINC:train": "f35cd83071d81e2ab560b6accd6045a3a3e63b09b071dfb4f5cfc075e358ef84",
+        "PHINC:test": "653ced12a8ac38fa620c616a4c938e15a071827fbf3b70296fdc04d9d766179d",
+        "PHINC:dev": "85905d4a4d59336a77c697ed268117a13ab630ae9f2d40a5c668d90dd0d44a8c"
+      },
+      "preprocessing_settings": {
+        "seq_len": 64,
+        "min_chars": 8,
+        "model_view": "NFC(text)[:seq_len]",
+        "split_configuration": "{\"algorithm\": \"randomized_largest_group_first_greedy_count_balance\", \"dedup_order\": \"sorted source_corpus,row_id; retain first\", \"grouping\": \"IndicCorpV2 source filename plus original line; PHINC row_id\", \"model_view\": \"NFC(text)[:64]\", \"seed\": 20261011, \"target_record_fractions\": {\"dev\": 0.05, \"test\": 0.05, \"train\": 0.9}}"
+      },
+      "vocabulary_sha256": "7184a2826a57c9776fa69975cdf5572977ab2dbb312356f4f5a23ec49fbe0331",
+      "best_dev_step": null
+    },
+    "21": {
+      "path": "/Users/samarthdubey/Documents/Codex/2026-10-11/i-am-conducting-research-on-bharatdlm/outputs/v3_mask_robustness/models/seed21.pt",
+      "sha256": "4b81419d397fc0a3e423924c8cca5386af1c4af231fb804a337ccf47b7267241",
+      "manifest_sha256": "08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77",
+      "split_counts": {
+        "train": 30338,
+        "dev": 1686,
+        "test": 1686
+      },
+      "split_digests": {
+        "train": "79a0fb00464a7db4d5e6580ec2ec79987f4e2d46a39092854912056654fa8cb1",
+        "dev": "be9476ea2714c0e0fc82b8a0ddaed1f89e5dceabcb07ee141d5509672fa08a68",
+        "test": "5714d8c2e31930a62601c18009b0a22dcc15402b016b1ad6a84b221c91bfd61d"
+      },
+      "source_group_digests": {
+        "IndicCorpV2:train": "0affd0531c13d1e071ee0188d05561eea8331f6cbd32c4567290af45a26b00ed",
+        "IndicCorpV2:test": "2826030ea1503814997bcad4d3f948563b7e28458addc241edee92e734e73d4d",
+        "IndicCorpV2:dev": "61878222ee03337551392fc224d22f7bda30d93fbced8adc114404f79e93c64b",
+        "PHINC:train": "f35cd83071d81e2ab560b6accd6045a3a3e63b09b071dfb4f5cfc075e358ef84",
+        "PHINC:test": "653ced12a8ac38fa620c616a4c938e15a071827fbf3b70296fdc04d9d766179d",
+        "PHINC:dev": "85905d4a4d59336a77c697ed268117a13ab630ae9f2d40a5c668d90dd0d44a8c"
+      },
+      "preprocessing_settings": {
+        "seq_len": 64,
+        "min_chars": 8,
+        "model_view": "NFC(text)[:seq_len]",
+        "split_configuration": "{\"algorithm\": \"randomized_largest_group_first_greedy_count_balance\", \"dedup_order\": \"sorted source_corpus,row_id; retain first\", \"grouping\": \"IndicCorpV2 source filename plus original line; PHINC row_id\", \"model_view\": \"NFC(text)[:64]\", \"seed\": 20261011, \"target_record_fractions\": {\"dev\": 0.05, \"test\": 0.05, \"train\": 0.9}}"
+      },
+      "vocabulary_sha256": "7184a2826a57c9776fa69975cdf5572977ab2dbb312356f4f5a23ec49fbe0331",
+      "best_dev_step": null
+    },
+    "42": {
+      "path": "/Users/samarthdubey/Documents/Codex/2026-10-11/i-am-conducting-research-on-bharatdlm/outputs/v3_mask_robustness/models/seed42.pt",
+      "sha256": "8ea30daf3cb694e9d2bfccd0b0d48041110357dbb54d36be2db12af8c3049414",
+      "manifest_sha256": "08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77",
+      "split_counts": {
+        "train": 30338,
+        "dev": 1686,
+        "test": 1686
+      },
+      "split_digests": {
+        "train": "79a0fb00464a7db4d5e6580ec2ec79987f4e2d46a39092854912056654fa8cb1",
+        "dev": "be9476ea2714c0e0fc82b8a0ddaed1f89e5dceabcb07ee141d5509672fa08a68",
+        "test": "5714d8c2e31930a62601c18009b0a22dcc15402b016b1ad6a84b221c91bfd61d"
+      },
+      "source_group_digests": {
+        "IndicCorpV2:train": "0affd0531c13d1e071ee0188d05561eea8331f6cbd32c4567290af45a26b00ed",
+        "IndicCorpV2:test": "2826030ea1503814997bcad4d3f948563b7e28458addc241edee92e734e73d4d",
+        "IndicCorpV2:dev": "61878222ee03337551392fc224d22f7bda30d93fbced8adc114404f79e93c64b",
+        "PHINC:train": "f35cd83071d81e2ab560b6accd6045a3a3e63b09b071dfb4f5cfc075e358ef84",
+        "PHINC:test": "653ced12a8ac38fa620c616a4c938e15a071827fbf3b70296fdc04d9d766179d",
+        "PHINC:dev": "85905d4a4d59336a77c697ed268117a13ab630ae9f2d40a5c668d90dd0d44a8c"
+      },
+      "preprocessing_settings": {
+        "seq_len": 64,
+        "min_chars": 8,
+        "model_view": "NFC(text)[:seq_len]",
+        "split_configuration": "{\"algorithm\": \"randomized_largest_group_first_greedy_count_balance\", \"dedup_order\": \"sorted source_corpus,row_id; retain first\", \"grouping\": \"IndicCorpV2 source filename plus original line; PHINC row_id\", \"model_view\": \"NFC(text)[:64]\", \"seed\": 20261011, \"target_record_fractions\": {\"dev\": 0.05, \"test\": 0.05, \"train\": 0.9}}"
+      },
+      "vocabulary_sha256": "7184a2826a57c9776fa69975cdf5572977ab2dbb312356f4f5a23ec49fbe0331",
+      "best_dev_step": null
+    }
+  },
+  "code_sha256": {
+    "tiny_dlmver2.py": "9b249e26d34304c0dda92ea4cced087f0b60a1123c1d78737ad1d042b125a400",
+    "scripts/run_v3_cell.py": "f1cb6c1605eb37a631675c2f40e54cf83bcdefae71f7d78f4693b2138318e4f4",
+    "scripts/aggregate_v3.py": "ed8386748d5bd5ec799f5bdb5e8ffd37b652f9a7778300067cd749e0e83043ec",
+    "scripts/audit_v3.py": "a26a8cfda8a27f1a8a7893274e720e805d1abf6fcef17dc13bfba5ef5661e977",
+    "scripts/run_remaining_grid.sh": "07cd5229ec76732c21ca4731b36117a9f990a6968b0c6b7ab68191fbcdac7da8",
+    "scripts/make_sha256_manifest.py": "8a0f377cb1affea20a437187c8557f926cc2e60f3231ff22156c9c819680cab1",
+    "scripts/final_v3_validation.py": "2a5c016b2bef906d90e043b98fa88165b01d2c335e86c27fbb64c363615a361c",
+    "tests/test_manifest.py": "c3403c2c9120152b6a0f79c180c54bec37ef9986138a2bead6ee1423bf16fa7f",
+    "tests/test_mc_dropout.py": "568ee74fe3f0d9221efee89f0912f03ece8c7d1205e201a7166adfbfc33c439b"
+  }
+}

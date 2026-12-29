@@ -1,0 +1,9 @@
+test_distinct_probe_scores_can_reverse_the_selected_word (test_word_cgr_scoring.WordCGRScoringTests.test_distinct_probe_scores_can_reverse_the_selected_word) ... ok
+test_joint_score_is_product_under_jointly_hidden_word (test_word_cgr_scoring.WordCGRScoringTests.test_joint_score_is_product_under_jointly_hidden_word) ... ok
+test_probed_score_is_minimum_of_separately_hidden_character_probabilities (test_word_cgr_scoring.WordCGRScoringTests.test_probed_score_is_minimum_of_separately_hidden_character_probabilities) ... ok
+test_scores_are_deliberately_distinct_and_joint_is_not_a_shared_path_alias (test_word_cgr_scoring.WordCGRScoringTests.test_scores_are_deliberately_distinct_and_joint_is_not_a_shared_path_alias) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.025s
+
+OK

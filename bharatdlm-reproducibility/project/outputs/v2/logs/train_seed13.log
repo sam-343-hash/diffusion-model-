@@ -1,0 +1,30 @@
+device=cpu parameters=0.14M vocabulary=293
+python=3.14.6 torch=2.14.1
+lines: raw=33710 unique=33710 train=30338 dev=1686 test=1686
+manifest_sha256=08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77 split_counts={'train': 30338, 'dev': 1686, 'test': 1686}
+step 1 train_weighted_loss 5.4959 lr 6.00e-06 elapsed 0s
+step 250 train_weighted_loss 4.2036 lr 2.98e-04 elapsed 2s
+step 500 train_weighted_loss 3.1342 lr 2.88e-04 elapsed 5s
+step 500 val_weighted_loss 3.4917 val_masked_cross_entropy 3.5207 val_masked_accuracy 0.1751
+saved best checkpoint to outputs/v2/models/seed13.pt
+step 750 train_weighted_loss 3.3801 lr 2.68e-04 elapsed 7s
+step 1000 train_weighted_loss 3.7838 lr 2.41e-04 elapsed 9s
+step 1000 val_weighted_loss 3.4006 val_masked_cross_entropy 3.4225 val_masked_accuracy 0.1734
+saved best checkpoint to outputs/v2/models/seed13.pt
+step 1250 train_weighted_loss 2.9443 lr 2.08e-04 elapsed 12s
+step 1500 train_weighted_loss 3.7408 lr 1.72e-04 elapsed 14s
+step 1500 val_weighted_loss 3.3768 val_masked_cross_entropy 3.3972 val_masked_accuracy 0.1794
+saved best checkpoint to outputs/v2/models/seed13.pt
+step 1750 train_weighted_loss 3.2189 lr 1.36e-04 elapsed 18s
+step 2000 train_weighted_loss 3.5106 lr 1.02e-04 elapsed 21s
+step 2000 val_weighted_loss 3.3672 val_masked_cross_entropy 3.3886 val_masked_accuracy 0.1802
+saved best checkpoint to outputs/v2/models/seed13.pt
+step 2250 train_weighted_loss 3.4634 lr 7.22e-05 elapsed 24s
+step 2500 train_weighted_loss 3.4238 lr 4.93e-05 elapsed 26s
+step 2500 val_weighted_loss 3.3607 val_masked_cross_entropy 3.3798 val_masked_accuracy 0.1805
+saved best checkpoint to outputs/v2/models/seed13.pt
+step 2750 train_weighted_loss 3.3370 lr 3.49e-05 elapsed 28s
+step 3000 train_weighted_loss 3.4899 lr 3.00e-05 elapsed 31s
+step 3000 val_weighted_loss 3.3590 val_masked_cross_entropy 3.3788 val_masked_accuracy 0.1809
+saved best checkpoint to outputs/v2/models/seed13.pt
+training_wall_seconds=30.998 peak_rss_bytes=378077184

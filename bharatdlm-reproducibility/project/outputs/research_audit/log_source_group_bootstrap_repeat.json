@@ -1,0 +1,47 @@
+{
+  "bootstrap_seed_base": 8675309,
+  "replicates": 10000,
+  "manifest_test_records": 1686,
+  "manifest_sha256": "08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77",
+  "datasets": {
+    "IndicCorpV2": {
+      "records": 1000,
+      "groups": 358,
+      "group_size_distribution": {
+        "1": 185,
+        "2": 45,
+        "3": 40,
+        "4": 29,
+        "5": 21,
+        "6": 11,
+        "7": 8,
+        "8": 5,
+        "9": 4,
+        "10": 2,
+        "11": 1,
+        "12": 2,
+        "13": 1,
+        "14": 1,
+        "15": 1,
+        "18": 1,
+        "71": 1
+      }
+    },
+    "PHINC": {
+      "records": 686,
+      "groups": 686,
+      "group_size_distribution": {
+        "1": 686
+      }
+    }
+  },
+  "raw_group_ids_globally_unique_across_corpora": true,
+  "source_groups_cross_splits": 0,
+  "v2_cells": 3,
+  "v3_cells": 15,
+  "method": "stratified by source_corpus; sample source groups with replacement within each corpus at the observed group count; retain all records for every draw; average repeated-cell per-record paired differences before resampling; combine corpus-specific draw estimates with fixed observed corpus denominators (record counts for macro, baseline scored characters for micro)",
+  "outputs": [
+    "/Users/samarthdubey/Documents/Codex/2026-10-11/i-am-conducting-research-on-bharatdlm/outputs/research_audit/source_group_bootstrap_results.csv",
+    "/Users/samarthdubey/Documents/Codex/2026-10-11/i-am-conducting-research-on-bharatdlm/outputs/research_audit/record_vs_cluster_bootstrap.csv"
+  ]
+}

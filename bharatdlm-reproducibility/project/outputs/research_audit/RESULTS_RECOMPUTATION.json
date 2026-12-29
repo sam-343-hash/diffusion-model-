@@ -1,0 +1,191 @@
+{
+  "status": "passed",
+  "cells": 15,
+  "methods": 25,
+  "item_method_rows": 632250,
+  "position_rows": 17711475,
+  "duplicate_item_keys": 0,
+  "cell_macro_micro_and_paired_bootstraps": "all matched saved aggregate tables within 2e-12",
+  "training_seed_mask_seed_and_all_cell_record_bootstraps": "all matched saved aggregate tables within 2e-12",
+  "position_confidence_auc_and_lowest_decile": "all 375 cell-method rows independently recomputed and matched",
+  "word_method_output_equivalence": {
+    "cgr_word_stored__vs__cgr_word_probed": {
+      "item_rows": 25290,
+      "macro_equal": 25289,
+      "units_equal": 25290,
+      "positions_equal": 25290,
+      "remasked_position_sets_equal": 25290,
+      "first_correct_vector_equal": 25290,
+      "final_correct_vector_equal": 25289
+    },
+    "cgr_word_stored__vs__cgr_word_probed_joint": {
+      "item_rows": 25290,
+      "macro_equal": 25289,
+      "units_equal": 25290,
+      "positions_equal": 25290,
+      "remasked_position_sets_equal": 25290,
+      "first_correct_vector_equal": 25290,
+      "final_correct_vector_equal": 25289
+    },
+    "cgr_word_probed__vs__cgr_word_probed_joint": {
+      "item_rows": 25290,
+      "macro_equal": 25290,
+      "units_equal": 25290,
+      "positions_equal": 25290,
+      "remasked_position_sets_equal": 25290,
+      "first_correct_vector_equal": 25290,
+      "final_correct_vector_equal": 25290
+    }
+  },
+  "independent_pooled_metrics": [
+    {
+      "method": "baseline",
+      "independent_macro_mean_over_15_cells": 0.17895124427854067,
+      "independent_pooled_micro_accuracy": 0.1801515684040996
+    },
+    {
+      "method": "cgr_token_entropy",
+      "independent_macro_mean_over_15_cells": 0.17894743483263106,
+      "independent_pooled_micro_accuracy": 0.18014733386123968
+    },
+    {
+      "method": "cgr_token_probed",
+      "independent_macro_mean_over_15_cells": 0.17893769815241115,
+      "independent_pooled_micro_accuracy": 0.18013745326123318
+    },
+    {
+      "method": "cgr_token_stored",
+      "independent_macro_mean_over_15_cells": 0.1789396446664126,
+      "independent_pooled_micro_accuracy": 0.18014027628980647
+    },
+    {
+      "method": "cgr_word_probed",
+      "independent_macro_mean_over_15_cells": 0.17893809809403702,
+      "independent_pooled_micro_accuracy": 0.18014733386123968
+    },
+    {
+      "method": "cgr_word_probed_joint",
+      "independent_macro_mean_over_15_cells": 0.17893809809403702,
+      "independent_pooled_micro_accuracy": 0.18014733386123968
+    },
+    {
+      "method": "cgr_word_stored",
+      "independent_macro_mean_over_15_cells": 0.178936935114017,
+      "independent_pooled_micro_accuracy": 0.18014592234695304
+    },
+    {
+      "method": "compute_matched_mc_dropout__cgr_token_entropy",
+      "independent_macro_mean_over_15_cells": 0.17884819271486768,
+      "independent_pooled_micro_accuracy": 0.18007534663262095
+    },
+    {
+      "method": "compute_matched_mc_dropout__cgr_token_probed",
+      "independent_macro_mean_over_15_cells": 0.17879566496480034,
+      "independent_pooled_micro_accuracy": 0.18005558543260797
+    },
+    {
+      "method": "compute_matched_mc_dropout__cgr_token_stored",
+      "independent_macro_mean_over_15_cells": 0.1788494338165184,
+      "independent_pooled_micro_accuracy": 0.18011204600407363
+    },
+    {
+      "method": "compute_matched_mc_dropout__cgr_word_probed",
+      "independent_macro_mean_over_15_cells": 0.17895561148026803,
+      "independent_pooled_micro_accuracy": 0.18016568354696602
+    },
+    {
+      "method": "compute_matched_mc_dropout__cgr_word_probed_joint",
+      "independent_macro_mean_over_15_cells": 0.17887629638059674,
+      "independent_pooled_micro_accuracy": 0.18009510783263394
+    },
+    {
+      "method": "compute_matched_mc_dropout__cgr_word_stored",
+      "independent_macro_mean_over_15_cells": 0.17896597053823532,
+      "independent_pooled_micro_accuracy": 0.18019250231841222
+    },
+    {
+      "method": "forward_call_idle_matched__cgr_token_entropy",
+      "independent_macro_mean_over_15_cells": 0.1789383466536842,
+      "independent_pooled_micro_accuracy": 0.18013745326123318
+    },
+    {
+      "method": "forward_call_idle_matched__cgr_token_probed",
+      "independent_macro_mean_over_15_cells": 0.17893864371314655,
+      "independent_pooled_micro_accuracy": 0.18013886477551982
+    },
+    {
+      "method": "forward_call_idle_matched__cgr_token_stored",
+      "independent_macro_mean_over_15_cells": 0.17893864371314655,
+      "independent_pooled_micro_accuracy": 0.18013886477551982
+    },
+    {
+      "method": "forward_call_idle_matched__cgr_word_probed",
+      "independent_macro_mean_over_15_cells": 0.17893768376541722,
+      "independent_pooled_micro_accuracy": 0.18013745326123318
+    },
+    {
+      "method": "forward_call_idle_matched__cgr_word_probed_joint",
+      "independent_macro_mean_over_15_cells": 0.17893768376541722,
+      "independent_pooled_micro_accuracy": 0.18013745326123318
+    },
+    {
+      "method": "forward_call_idle_matched__cgr_word_stored",
+      "independent_macro_mean_over_15_cells": 0.17893562360500517,
+      "independent_pooled_micro_accuracy": 0.18013321871837326
+    },
+    {
+      "method": "random_matched__cgr_token_entropy",
+      "independent_macro_mean_over_15_cells": 0.1789297396404898,
+      "independent_pooled_micro_accuracy": 0.18014027628980647
+    },
+    {
+      "method": "random_matched__cgr_token_probed",
+      "independent_macro_mean_over_15_cells": 0.17894434707012544,
+      "independent_pooled_micro_accuracy": 0.18014874537552633
+    },
+    {
+      "method": "random_matched__cgr_token_stored",
+      "independent_macro_mean_over_15_cells": 0.17894434707012544,
+      "independent_pooled_micro_accuracy": 0.18014874537552633
+    },
+    {
+      "method": "random_matched__cgr_word_probed",
+      "independent_macro_mean_over_15_cells": 0.17893021752874663,
+      "independent_pooled_micro_accuracy": 0.18013745326123318
+    },
+    {
+      "method": "random_matched__cgr_word_probed_joint",
+      "independent_macro_mean_over_15_cells": 0.17893021752874663,
+      "independent_pooled_micro_accuracy": 0.18013745326123318
+    },
+    {
+      "method": "random_matched__cgr_word_stored",
+      "independent_macro_mean_over_15_cells": 0.17893021752874663,
+      "independent_pooled_micro_accuracy": 0.18013745326123318
+    }
+  ],
+  "repeat_mask_dependence_handling": "repeated cells are averaged within record ID before seed-level and all-grid record bootstrap",
+  "bootstrap_scope_caveat": "record bootstrap does not cluster IndicCorpV2 segments sharing a source_group_id",
+  "manifest_checkpoint_and_deterministic_masks": {
+    "manifest_sha256": "08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77",
+    "split_counts": {
+      "train": 30338,
+      "test": 1686,
+      "dev": 1686
+    },
+    "source_group_cross_split_collisions": 0,
+    "cross_split_full_text_or_64_char_model_view_collisions": 0,
+    "checkpoint_manifest_bindings": {
+      "13": "08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77",
+      "21": "08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77",
+      "42": "08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77"
+    },
+    "deterministic_test_masks_recreated": {
+      "202": 1686,
+      "303": 1686,
+      "404": 1686,
+      "505": 1686,
+      "606": 1686
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "cells": 15,
+  "methods": 25,
+  "item_method_rows": 632250,
+  "position_rows": 17711475,
+  "duplicate_item_keys": 0,
+  "cell_macro_micro_and_paired_bootstraps": "all matched saved aggregate tables within 2e-12",
+  "training_seed_mask_seed_and_all_cell_record_bootstraps": "all matched saved aggregate tables within 2e-12",
+  "position_confidence_auc_and_lowest_decile": "all 375 cell-method rows independently recomputed and matched",
+  "repeat_mask_dependence_handling": "repeated cells are averaged within record ID before seed-level and all-grid record bootstrap",
+  "bootstrap_scope_caveat": "record bootstrap does not cluster IndicCorpV2 segments sharing a source_group_id",
+  "manifest_checkpoint_and_deterministic_masks": {
+    "manifest_sha256": "08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77",
+    "split_counts": {
+      "train": 30338,
+      "test": 1686,
+      "dev": 1686
+    },
+    "source_group_cross_split_collisions": 0,
+    "cross_split_full_text_or_64_char_model_view_collisions": 0,
+    "checkpoint_manifest_bindings": {
+      "13": "08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77",
+      "21": "08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77",
+      "42": "08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77"
+    },
+    "deterministic_test_masks_recreated": {
+      "202": 1686,
+      "303": 1686,
+      "404": 1686,
+      "505": 1686,
+      "606": 1686
+    }
+  }
+}

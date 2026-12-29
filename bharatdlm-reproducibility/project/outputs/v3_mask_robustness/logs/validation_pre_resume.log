@@ -1,0 +1,89 @@
+{
+  "status": "validated_completed_subset",
+  "completed_cells": [
+    {
+      "training_seed": 13,
+      "mask_seed": 202,
+      "test_records": 1686,
+      "item_method_rows": 42150,
+      "position_rows": 1179825,
+      "mc_controls": 10116,
+      "idle_diagnostics": 10116,
+      "summed_method_wall_seconds": 991.407,
+      "recorded_end_to_end_wall_seconds": null
+    },
+    {
+      "training_seed": 21,
+      "mask_seed": 202,
+      "test_records": 1686,
+      "item_method_rows": 42150,
+      "position_rows": 1179825,
+      "mc_controls": 10116,
+      "idle_diagnostics": 10116,
+      "summed_method_wall_seconds": 997.989,
+      "recorded_end_to_end_wall_seconds": 1053.325239292004
+    },
+    {
+      "training_seed": 42,
+      "mask_seed": 202,
+      "test_records": 1686,
+      "item_method_rows": 42150,
+      "position_rows": 1179825,
+      "mc_controls": 10116,
+      "idle_diagnostics": 10116,
+      "summed_method_wall_seconds": 1053.521,
+      "recorded_end_to_end_wall_seconds": 1118.861346333004
+    }
+  ],
+  "training_seeds": [
+    13,
+    21,
+    42
+  ],
+  "mask_seeds": [
+    202
+  ],
+  "method_names": [
+    "baseline",
+    "cgr_token_entropy",
+    "cgr_token_probed",
+    "cgr_token_stored",
+    "cgr_word_probed",
+    "cgr_word_probed_joint",
+    "cgr_word_stored",
+    "compute_matched_mc_dropout__cgr_token_entropy",
+    "compute_matched_mc_dropout__cgr_token_probed",
+    "compute_matched_mc_dropout__cgr_token_stored",
+    "compute_matched_mc_dropout__cgr_word_probed",
+    "compute_matched_mc_dropout__cgr_word_probed_joint",
+    "compute_matched_mc_dropout__cgr_word_stored",
+    "forward_call_idle_matched__cgr_token_entropy",
+    "forward_call_idle_matched__cgr_token_probed",
+    "forward_call_idle_matched__cgr_token_stored",
+    "forward_call_idle_matched__cgr_word_probed",
+    "forward_call_idle_matched__cgr_word_probed_joint",
+    "forward_call_idle_matched__cgr_word_stored",
+    "random_matched__cgr_token_entropy",
+    "random_matched__cgr_token_probed",
+    "random_matched__cgr_token_stored",
+    "random_matched__cgr_word_probed",
+    "random_matched__cgr_word_probed_joint",
+    "random_matched__cgr_word_stored"
+  ],
+  "totals": {
+    "item_method_rows": 126450,
+    "position_rows": 3539475,
+    "mc_controls": 30348,
+    "idle_diagnostics": 30348,
+    "network_calls": 3366682,
+    "sequence_evaluations": 3658777
+  },
+  "test_record_ids_identical_across_cells": true,
+  "mask_manifests_identical_across_training_seeds": true,
+  "all_mc_budgets_exact_and_variance_positive": true,
+  "all_forward_hooks_verified": true,
+  "mc_no_remasking": true,
+  "random_remasking_unit_counts_match_paired_cgr": true,
+  "manifest_leakage_audit_zero_collisions": true,
+  "safeguard_tests_passed": 14
+}

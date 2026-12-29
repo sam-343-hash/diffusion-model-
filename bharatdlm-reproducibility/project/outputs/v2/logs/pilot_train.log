@@ -1,0 +1,14 @@
+device=cpu parameters=0.14M vocabulary=293
+python=3.14.6 torch=2.14.1
+lines: raw=33710 unique=33710 train=30338 dev=1686 test=1686
+manifest_sha256=08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77 split_counts={'train': 30338, 'dev': 1686, 'test': 1686}
+step 1 train_weighted_loss 5.4959 lr 6.00e-05 elapsed 0s
+step 25 train_weighted_loss 5.5346 lr 2.82e-04 elapsed 0s
+step 50 train_weighted_loss 4.4436 lr 1.88e-04 elapsed 1s
+step 50 val_weighted_loss 4.7403 val_masked_cross_entropy 4.7335 val_masked_accuracy 0.1751
+saved best checkpoint to outputs/v2/models/pilot_seed13.pt
+step 75 train_weighted_loss 4.0208 lr 7.82e-05 elapsed 1s
+step 100 train_weighted_loss 4.7433 lr 3.00e-05 elapsed 1s
+step 100 val_weighted_loss 4.4729 val_masked_cross_entropy 4.4681 val_masked_accuracy 0.1751
+saved best checkpoint to outputs/v2/models/pilot_seed13.pt
+training_wall_seconds=1.729 peak_rss_bytes=372703232

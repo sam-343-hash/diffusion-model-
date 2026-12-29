@@ -1,0 +1,12 @@
+candidate,reference,metric,script,items,mean_difference,ci_low,ci_high
+cgr_token_stored,baseline,macro_accuracy,all,12,0.0,0.0,0.0
+cgr_token_stored,random_matched__cgr_token_stored,macro_accuracy,all,12,0.0,0.0,0.0
+cgr_token_stored,forward_call_matched__cgr_token_stored,macro_accuracy,all,12,0.0,0.0,0.0
+cgr_word_stored,baseline,macro_accuracy,all,12,0.0,0.0,0.0
+cgr_word_stored,random_matched__cgr_word_stored,macro_accuracy,all,12,0.0,0.0,0.0
+cgr_word_stored,forward_call_matched__cgr_word_stored,macro_accuracy,all,12,0.0,0.0,0.0
+cgr_word_stored,cgr_token_stored,oov_excess,all,12,0.0,0.0,0.0
+cgr_word_stored,cgr_token_stored,invalid_mark_excess,all,12,0.0,0.0,0.0
+cgr_token_probed,baseline,macro_accuracy,all,12,0.0,0.0,0.0
+cgr_token_probed,random_matched__cgr_token_probed,macro_accuracy,all,12,0.0,0.0,0.0
+cgr_token_probed,forward_call_matched__cgr_token_probed,macro_accuracy,all,12,0.0,0.0,0.0

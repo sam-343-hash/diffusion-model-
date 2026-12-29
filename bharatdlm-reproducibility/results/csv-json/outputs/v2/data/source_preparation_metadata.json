@@ -1,0 +1,47 @@
+{
+  "downloaded_at_utc": "2026-10-11T13:50:37.954485+00:00",
+  "phinc_url": "https://huggingface.co/datasets/LingoIITGN/PHINC/resolve/main/PHINC.csv",
+  "phinc_sha256": "325ba383cd6d73e0c3128885e2a79133e612ec03d18c8b55506d0b4b12ec68ed",
+  "indiccorp_hindi_urls": [
+    "https://huggingface.co/datasets/ai4bharat/IndicCorpV2/resolve/main/data/hi-1.txt",
+    "https://huggingface.co/datasets/ai4bharat/IndicCorpV2/resolve/main/data/hi-2.txt",
+    "https://huggingface.co/datasets/ai4bharat/IndicCorpV2/resolve/main/data/hi-3.txt"
+  ],
+  "split_seed": 20261011,
+  "min_length": 8,
+  "counts": {
+    "PHINC": {
+      "source_rows": 13738,
+      "empty": 0,
+      "short": 3,
+      "duplicate": 2
+    },
+    "IndicCorpV2": {
+      "segments_seen": 20264,
+      "empty": 0,
+      "short": 184,
+      "non_devanagari": 9,
+      "duplicate": 71
+    },
+    "final_by_source_split": {
+      "PHINC": {
+        "train": 12359,
+        "dev": 686,
+        "test": 688
+      },
+      "IndicCorpV2": {
+        "train": 18000,
+        "dev": 1000,
+        "test": 1000
+      }
+    }
+  },
+  "prepared_file_sha256": {
+    "phinc_hinglish.txt": "7f1f9533919284aa4b2a62907968f7eb87f984e7718ec01152c055e2772aa817",
+    "indiccorp_hindi.txt": "4947a3cf9398616eb5ec46a7f462d047066f3c9d95839ad3863937f03016eee8",
+    "combined_train_dev_test_manifest.csv": "99936ef85925f1d1b3553427d801f87d394d6696835c5b1dfe7d50593d9f0592",
+    "train.txt": "920de53c09d6ee7665e0364b294c0d6aa79ec7e01bee6ac72910c47949925d44",
+    "dev.txt": "682ff732aba5a540bff106eb742ed7c01000629424191db011a84fdd707ac1ca",
+    "test.txt": "e35a54602c19349841abbf45fe923053d0dcf39816f36216fd7670506c850303"
+  }
+}

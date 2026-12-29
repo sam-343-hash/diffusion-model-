@@ -1,0 +1,83 @@
+device=cpu items=12 dropped_short=0 scripts={'devanagari': 6, 'roman': 6} seeds=[101, 202, 303]
+script labels come from character ranges only; the roman group cannot separate English from Hinglish
+wrote 36 rows to outputs/v2/logs/pilot/pilot_mask_manifest.csv
+wrote 684 rows to outputs/v2/logs/pilot/pilot_item_results.csv
+wrote 18772 rows to outputs/v2/logs/pilot/pilot_position_results.csv
+wrote 684 rows to outputs/v2/logs/pilot/pilot_compute_matching.csv
+wrote 57 rows to outputs/v2/logs/pilot/pilot_summary.csv
+wrote 38 rows to outputs/v2/logs/pilot/pilot_source_summary.csv
+wrote 22 rows to outputs/v2/logs/pilot/pilot_comparisons.csv
+wrote 19 rows to outputs/v2/logs/pilot/pilot_confidence_analysis.csv
+wrote 95 rows to outputs/v2/logs/pilot/pilot_confidence_bins.csv
+wrote 184 rows to outputs/v2/logs/pilot/pilot_confidence_by_step.csv
+
+summary (script=all)
+baseline                                         final_acc=0.1820 first_acc=0.1820 calls=8.0000 remasked=0.0000 flips=0.0000 idle=0.0000 call_mismatch=n/a
+cgr_token_entropy                                final_acc=0.1820 first_acc=0.1820 calls=16.0000 remasked=25.7778 flips=0.0000 idle=0.0000 call_mismatch=n/a
+cgr_token_probed                                 final_acc=0.1820 first_acc=0.1820 calls=24.0000 remasked=24.1667 flips=0.0000 idle=0.0000 call_mismatch=n/a
+cgr_token_stored                                 final_acc=0.1820 first_acc=0.1820 calls=16.0000 remasked=25.7778 flips=0.0000 idle=0.0000 call_mismatch=n/a
+cgr_word_probed                                  final_acc=0.1820 first_acc=0.1820 calls=8.0000 remasked=0.0000 flips=0.0000 idle=0.0000 call_mismatch=n/a
+cgr_word_probed_joint                            final_acc=0.1820 first_acc=0.1820 calls=8.0000 remasked=0.0000 flips=0.0000 idle=0.0000 call_mismatch=n/a
+cgr_word_stored                                  final_acc=0.1820 first_acc=0.1820 calls=8.0000 remasked=0.0000 flips=0.0000 idle=0.0000 call_mismatch=n/a
+compute_matched__cgr_token_entropy               final_acc=0.1820 first_acc=0.1820 calls=16.0000 remasked=0.0000 flips=0.0000 idle=1.1944 call_mismatch=0.0000
+compute_matched__cgr_token_probed                final_acc=0.1820 first_acc=0.1820 calls=24.0000 remasked=0.0000 flips=0.0000 idle=3.1944 call_mismatch=0.0000
+compute_matched__cgr_token_stored                final_acc=0.1820 first_acc=0.1820 calls=16.0000 remasked=0.0000 flips=0.0000 idle=1.1944 call_mismatch=0.0000
+compute_matched__cgr_word_probed                 final_acc=0.1820 first_acc=0.1820 calls=8.0000 remasked=0.0000 flips=0.0000 idle=0.0000 call_mismatch=0.0000
+compute_matched__cgr_word_probed_joint           final_acc=0.1820 first_acc=0.1820 calls=8.0000 remasked=0.0000 flips=0.0000 idle=0.0000 call_mismatch=0.0000
+compute_matched__cgr_word_stored                 final_acc=0.1820 first_acc=0.1820 calls=8.0000 remasked=0.0000 flips=0.0000 idle=0.0000 call_mismatch=0.0000
+random_matched__cgr_token_entropy                final_acc=0.1820 first_acc=0.1820 calls=16.0000 remasked=25.7778 flips=0.0000 idle=0.0000 call_mismatch=0.0000
+random_matched__cgr_token_probed                 final_acc=0.1820 first_acc=0.1820 calls=16.0000 remasked=24.1667 flips=0.0000 idle=0.0000 call_mismatch=-8.0000
+random_matched__cgr_token_stored                 final_acc=0.1820 first_acc=0.1820 calls=16.0000 remasked=25.7778 flips=0.0000 idle=0.0000 call_mismatch=0.0000
+random_matched__cgr_word_probed                  final_acc=0.1820 first_acc=0.1820 calls=8.0000 remasked=0.0000 flips=0.0000 idle=0.0000 call_mismatch=0.0000
+random_matched__cgr_word_probed_joint            final_acc=0.1820 first_acc=0.1820 calls=8.0000 remasked=0.0000 flips=0.0000 idle=0.0000 call_mismatch=0.0000
+random_matched__cgr_word_stored                  final_acc=0.1820 first_acc=0.1820 calls=8.0000 remasked=0.0000 flips=0.0000 idle=0.0000 call_mismatch=0.0000
+
+compute-matched controls: 189 of 216 runs matched through the decoding schedule alone, 27 needed idle forward passes (outputs discarded) to reach the CGR call count
+
+H-A confidence analysis (script=all, first-commit probability vs first-commit correctness)
+baseline                                         n=988 acc=0.1842 lowest10%=0.1111 rest=0.1924 auroc=0.5218
+cgr_token_stored                                 n=988 acc=0.1842 lowest10%=0.1111 rest=0.1924 auroc=0.5218
+random_matched__cgr_token_stored                 n=988 acc=0.1842 lowest10%=0.1111 rest=0.1924 auroc=0.5218
+compute_matched__cgr_token_stored                n=988 acc=0.1842 lowest10%=0.1212 rest=0.1912 auroc=0.5213
+cgr_word_stored                                  n=988 acc=0.1842 lowest10%=0.1111 rest=0.1924 auroc=0.5218
+random_matched__cgr_word_stored                  n=988 acc=0.1842 lowest10%=0.1111 rest=0.1924 auroc=0.5218
+compute_matched__cgr_word_stored                 n=988 acc=0.1842 lowest10%=0.1111 rest=0.1924 auroc=0.5218
+cgr_token_entropy                                n=988 acc=0.1842 lowest10%=0.1111 rest=0.1924 auroc=0.5218
+random_matched__cgr_token_entropy                n=988 acc=0.1842 lowest10%=0.1111 rest=0.1924 auroc=0.5218
+compute_matched__cgr_token_entropy               n=988 acc=0.1842 lowest10%=0.1212 rest=0.1912 auroc=0.5213
+cgr_token_probed                                 n=988 acc=0.1842 lowest10%=0.1111 rest=0.1924 auroc=0.5218
+random_matched__cgr_token_probed                 n=988 acc=0.1842 lowest10%=0.1111 rest=0.1924 auroc=0.5218
+compute_matched__cgr_token_probed                n=988 acc=0.1842 lowest10%=0.1313 rest=0.1901 auroc=0.5214
+cgr_word_probed                                  n=988 acc=0.1842 lowest10%=0.1111 rest=0.1924 auroc=0.5218
+random_matched__cgr_word_probed                  n=988 acc=0.1842 lowest10%=0.1111 rest=0.1924 auroc=0.5218
+compute_matched__cgr_word_probed                 n=988 acc=0.1842 lowest10%=0.1111 rest=0.1924 auroc=0.5218
+cgr_word_probed_joint                            n=988 acc=0.1842 lowest10%=0.1111 rest=0.1924 auroc=0.5218
+random_matched__cgr_word_probed_joint            n=988 acc=0.1842 lowest10%=0.1111 rest=0.1924 auroc=0.5218
+compute_matched__cgr_word_probed_joint           n=988 acc=0.1842 lowest10%=0.1111 rest=0.1924 auroc=0.5218
+
+paired comparisons (script=all, candidate minus reference, bootstrap 95% interval over items)
+cgr_token_stored vs baseline [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_token_stored vs random_matched__cgr_token_stored [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_token_stored vs compute_matched__cgr_token_stored [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_word_stored vs baseline [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_word_stored vs random_matched__cgr_word_stored [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_word_stored vs compute_matched__cgr_word_stored [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_word_stored vs cgr_token_stored [oov_excess] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_word_stored vs cgr_token_stored [invalid_mark_excess] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_token_entropy vs baseline [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_token_entropy vs random_matched__cgr_token_entropy [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_token_entropy vs compute_matched__cgr_token_entropy [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_token_probed vs baseline [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_token_probed vs random_matched__cgr_token_probed [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_token_probed vs compute_matched__cgr_token_probed [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_word_probed vs baseline [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_word_probed vs random_matched__cgr_word_probed [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_word_probed vs compute_matched__cgr_word_probed [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_word_probed vs cgr_token_probed [oov_excess] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_word_probed vs cgr_token_probed [invalid_mark_excess] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_word_probed_joint vs baseline [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_word_probed_joint vs random_matched__cgr_word_probed_joint [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+cgr_word_probed_joint vs compute_matched__cgr_word_probed_joint [macro_accuracy] items=12 diff=0.0000 ci=(0.0000, 0.0000)
+
+note: seeds change masks and random-control draws only; one trained model is evaluated, so intervals do not cover training variance
+benchmark_wall_seconds=6.038 peak_rss_bytes=288997376

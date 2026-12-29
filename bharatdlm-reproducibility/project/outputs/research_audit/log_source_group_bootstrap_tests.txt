@@ -1,0 +1,8 @@
+test_cluster_interval_is_reproducible (outputs.research_audit.tests.test_source_group_bootstrap.SourceGroupBootstrapTests.test_cluster_interval_is_reproducible) ... ok
+test_paired_difference_aggregation_averages_cells_per_record (outputs.research_audit.tests.test_source_group_bootstrap.SourceGroupBootstrapTests.test_paired_difference_aggregation_averages_cells_per_record) ... ok
+test_sampler_keeps_clusters_whole_and_stratified (outputs.research_audit.tests.test_source_group_bootstrap.SourceGroupBootstrapTests.test_sampler_keeps_clusters_whole_and_stratified) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.045s
+
+OK

@@ -1,0 +1,42 @@
+{
+  "manifest": "group_modelview_v2_manifest.csv",
+  "manifest_sha256": "08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77",
+  "records": 33710,
+  "removed_modelview_or_fulltext_duplicates": 23,
+  "counts": {
+    "IndicCorpV2": {
+      "train": 17995,
+      "dev": 1000,
+      "test": 1000
+    },
+    "PHINC": {
+      "train": 12343,
+      "dev": 686,
+      "test": 686
+    }
+  },
+  "groups": {
+    "IndicCorpV2": {
+      "train": 6500,
+      "dev": 355,
+      "test": 358
+    },
+    "PHINC": {
+      "train": 12343,
+      "dev": 686,
+      "test": 686
+    }
+  },
+  "configuration": {
+    "algorithm": "randomized_largest_group_first_greedy_count_balance",
+    "dedup_order": "sorted source_corpus,row_id; retain first",
+    "grouping": "IndicCorpV2 source filename plus original line; PHINC row_id",
+    "model_view": "NFC(text)[:64]",
+    "seed": 20261011,
+    "target_record_fractions": {
+      "dev": 0.05,
+      "test": 0.05,
+      "train": 0.9
+    }
+  }
+}

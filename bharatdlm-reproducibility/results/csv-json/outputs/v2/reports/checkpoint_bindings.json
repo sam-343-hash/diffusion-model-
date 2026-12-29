@@ -1,0 +1,89 @@
+{
+  "13": {
+    "manifest_sha256": "08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77",
+    "split_counts": {
+      "train": 30338,
+      "dev": 1686,
+      "test": 1686
+    },
+    "split_digests": {
+      "train": "79a0fb00464a7db4d5e6580ec2ec79987f4e2d46a39092854912056654fa8cb1",
+      "dev": "be9476ea2714c0e0fc82b8a0ddaed1f89e5dceabcb07ee141d5509672fa08a68",
+      "test": "5714d8c2e31930a62601c18009b0a22dcc15402b016b1ad6a84b221c91bfd61d"
+    },
+    "source_group_digests": {
+      "IndicCorpV2:train": "0affd0531c13d1e071ee0188d05561eea8331f6cbd32c4567290af45a26b00ed",
+      "IndicCorpV2:test": "2826030ea1503814997bcad4d3f948563b7e28458addc241edee92e734e73d4d",
+      "IndicCorpV2:dev": "61878222ee03337551392fc224d22f7bda30d93fbced8adc114404f79e93c64b",
+      "PHINC:train": "f35cd83071d81e2ab560b6accd6045a3a3e63b09b071dfb4f5cfc075e358ef84",
+      "PHINC:test": "653ced12a8ac38fa620c616a4c938e15a071827fbf3b70296fdc04d9d766179d",
+      "PHINC:dev": "85905d4a4d59336a77c697ed268117a13ab630ae9f2d40a5c668d90dd0d44a8c"
+    },
+    "preprocessing_settings": {
+      "seq_len": 64,
+      "min_chars": 8,
+      "model_view": "NFC(text)[:seq_len]",
+      "split_configuration": "{\"algorithm\": \"randomized_largest_group_first_greedy_count_balance\", \"dedup_order\": \"sorted source_corpus,row_id; retain first\", \"grouping\": \"IndicCorpV2 source filename plus original line; PHINC row_id\", \"model_view\": \"NFC(text)[:64]\", \"seed\": 20261011, \"target_record_fractions\": {\"dev\": 0.05, \"test\": 0.05, \"train\": 0.9}}"
+    },
+    "vocabulary_sha256": "945e01dd3b35b1f50f6f0c99aa1f86cbbffcfcfdf7af12ef5083c3128681a2ce",
+    "best_dev_step": 3000
+  },
+  "21": {
+    "manifest_sha256": "08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77",
+    "split_counts": {
+      "train": 30338,
+      "dev": 1686,
+      "test": 1686
+    },
+    "split_digests": {
+      "train": "79a0fb00464a7db4d5e6580ec2ec79987f4e2d46a39092854912056654fa8cb1",
+      "dev": "be9476ea2714c0e0fc82b8a0ddaed1f89e5dceabcb07ee141d5509672fa08a68",
+      "test": "5714d8c2e31930a62601c18009b0a22dcc15402b016b1ad6a84b221c91bfd61d"
+    },
+    "source_group_digests": {
+      "IndicCorpV2:train": "0affd0531c13d1e071ee0188d05561eea8331f6cbd32c4567290af45a26b00ed",
+      "IndicCorpV2:test": "2826030ea1503814997bcad4d3f948563b7e28458addc241edee92e734e73d4d",
+      "IndicCorpV2:dev": "61878222ee03337551392fc224d22f7bda30d93fbced8adc114404f79e93c64b",
+      "PHINC:train": "f35cd83071d81e2ab560b6accd6045a3a3e63b09b071dfb4f5cfc075e358ef84",
+      "PHINC:test": "653ced12a8ac38fa620c616a4c938e15a071827fbf3b70296fdc04d9d766179d",
+      "PHINC:dev": "85905d4a4d59336a77c697ed268117a13ab630ae9f2d40a5c668d90dd0d44a8c"
+    },
+    "preprocessing_settings": {
+      "seq_len": 64,
+      "min_chars": 8,
+      "model_view": "NFC(text)[:seq_len]",
+      "split_configuration": "{\"algorithm\": \"randomized_largest_group_first_greedy_count_balance\", \"dedup_order\": \"sorted source_corpus,row_id; retain first\", \"grouping\": \"IndicCorpV2 source filename plus original line; PHINC row_id\", \"model_view\": \"NFC(text)[:64]\", \"seed\": 20261011, \"target_record_fractions\": {\"dev\": 0.05, \"test\": 0.05, \"train\": 0.9}}"
+    },
+    "vocabulary_sha256": "945e01dd3b35b1f50f6f0c99aa1f86cbbffcfcfdf7af12ef5083c3128681a2ce",
+    "best_dev_step": 3000
+  },
+  "42": {
+    "manifest_sha256": "08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77",
+    "split_counts": {
+      "train": 30338,
+      "dev": 1686,
+      "test": 1686
+    },
+    "split_digests": {
+      "train": "79a0fb00464a7db4d5e6580ec2ec79987f4e2d46a39092854912056654fa8cb1",
+      "dev": "be9476ea2714c0e0fc82b8a0ddaed1f89e5dceabcb07ee141d5509672fa08a68",
+      "test": "5714d8c2e31930a62601c18009b0a22dcc15402b016b1ad6a84b221c91bfd61d"
+    },
+    "source_group_digests": {
+      "IndicCorpV2:train": "0affd0531c13d1e071ee0188d05561eea8331f6cbd32c4567290af45a26b00ed",
+      "IndicCorpV2:test": "2826030ea1503814997bcad4d3f948563b7e28458addc241edee92e734e73d4d",
+      "IndicCorpV2:dev": "61878222ee03337551392fc224d22f7bda30d93fbced8adc114404f79e93c64b",
+      "PHINC:train": "f35cd83071d81e2ab560b6accd6045a3a3e63b09b071dfb4f5cfc075e358ef84",
+      "PHINC:test": "653ced12a8ac38fa620c616a4c938e15a071827fbf3b70296fdc04d9d766179d",
+      "PHINC:dev": "85905d4a4d59336a77c697ed268117a13ab630ae9f2d40a5c668d90dd0d44a8c"
+    },
+    "preprocessing_settings": {
+      "seq_len": 64,
+      "min_chars": 8,
+      "model_view": "NFC(text)[:seq_len]",
+      "split_configuration": "{\"algorithm\": \"randomized_largest_group_first_greedy_count_balance\", \"dedup_order\": \"sorted source_corpus,row_id; retain first\", \"grouping\": \"IndicCorpV2 source filename plus original line; PHINC row_id\", \"model_view\": \"NFC(text)[:64]\", \"seed\": 20261011, \"target_record_fractions\": {\"dev\": 0.05, \"test\": 0.05, \"train\": 0.9}}"
+    },
+    "vocabulary_sha256": "945e01dd3b35b1f50f6f0c99aa1f86cbbffcfcfdf7af12ef5083c3128681a2ce",
+    "best_dev_step": 3000
+  }
+}

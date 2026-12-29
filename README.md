@@ -46,3 +46,6 @@ No figures, external tables, or other `\input`, `\include`, or `\includegraphics
 The quoted Hindi record is verified in the corrected split manifest as IndicCorpV2 training record `indiccorp:hi-1.txt:10001:0`; its text, source group, and train split are retained in the manifest. The paper reports the benchmark and audit results without rerunning the benchmark. V3 remains a post-hoc exploratory extension on the same held-out records.
 
 The complete source package is also provided as `BharatDLM_research_paper_source.zip`. Verify it with `unzip -t BharatDLM_research_paper_source.zip` and compare the PDF/source hashes against `SHA256SUMS.txt`.
+## Research implementation and benchmark evidence
+
+The paper directory is preserved. The actual BharatDLM implementation, frozen checkpoints, corrected manifests, v2/v3 result exports, run logs, audit reports, method traces, and source-group bootstrap analysis are in [bharatdlm-reproducibility/README.md](bharatdlm-reproducibility/README.md). CSV results are losslessly Zstandard-compressed with a restore script; see its result index and checksums.

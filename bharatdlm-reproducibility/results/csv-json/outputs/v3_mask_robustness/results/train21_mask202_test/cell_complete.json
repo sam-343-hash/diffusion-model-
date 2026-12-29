@@ -1,0 +1,19 @@
+{
+  "training_seed": 21,
+  "mask_seed": 202,
+  "split": "test",
+  "items": 1686,
+  "item_method_rows": 42150,
+  "position_rows": 1179825,
+  "wall_seconds": 1053.325239292004,
+  "frozen_settings": {
+    "threshold": 0.4,
+    "budget": 1,
+    "denoise_steps": 16,
+    "max_remasks": 1,
+    "extra_passes": 1,
+    "mask_rate": 0.5
+  },
+  "sequence_budget_match": true,
+  "summed_method_wall_seconds": 997.989
+}

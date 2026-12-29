@@ -1,0 +1,7 @@
+source_corpus,split,records,parent_groups
+IndicCorpV2,train,17995,6500
+IndicCorpV2,dev,1000,355
+IndicCorpV2,test,1000,358
+PHINC,train,12343,12343
+PHINC,dev,686,686
+PHINC,test,686,686

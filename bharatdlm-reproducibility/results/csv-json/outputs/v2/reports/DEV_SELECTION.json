@@ -1,0 +1,15 @@
+{
+  "selection_rule": "maximize mean macro masked-character accuracy across six non-variant CGR methods; tie-break lower mean sequence evaluations, then network calls, then lower threshold, then budget",
+  "selected": {
+    "configuration": "t04_b1",
+    "threshold": 0.4,
+    "budget": 1,
+    "mean_cgr_macro_accuracy": 0.17837702904371586,
+    "mean_cgr_micro_accuracy": 0.1812490456558253,
+    "mean_cgr_sequence_evaluations": 37.092592592592595,
+    "mean_cgr_network_calls": 25.604166666666668
+  },
+  "max_macro_accuracy": 0.17837702904371586,
+  "configs": 12,
+  "data_split": "dev only"
+}

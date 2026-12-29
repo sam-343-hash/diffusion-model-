@@ -1,0 +1,30 @@
+{
+  "argv": [
+    "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+    "/Users/samarthdubey/Documents/Codex/2026-10-11/i-am-conducting-research-on-bharatdlm/outputs/v3_mask_robustness/scripts/run_v3_cell.py",
+    "--manifest",
+    "/Users/samarthdubey/Documents/Codex/2026-10-11/i-am-conducting-research-on-bharatdlm/outputs/v3_mask_robustness/data/group_modelview_v2_manifest.csv",
+    "--checkpoint",
+    "/Users/samarthdubey/Documents/Codex/2026-10-11/i-am-conducting-research-on-bharatdlm/outputs/v3_mask_robustness/models/seed13.pt",
+    "--training-seed",
+    "13",
+    "--mask-seed",
+    "404",
+    "--eval-split",
+    "test",
+    "--max-items",
+    "1686",
+    "--output-root",
+    "/Users/samarthdubey/Documents/Codex/2026-10-11/i-am-conducting-research-on-bharatdlm/outputs/v3_mask_robustness"
+  ],
+  "manifest": "/Users/samarthdubey/Documents/Codex/2026-10-11/i-am-conducting-research-on-bharatdlm/outputs/v3_mask_robustness/data/group_modelview_v2_manifest.csv",
+  "checkpoint": "/Users/samarthdubey/Documents/Codex/2026-10-11/i-am-conducting-research-on-bharatdlm/outputs/v3_mask_robustness/models/seed13.pt",
+  "frozen_settings": {
+    "threshold": 0.4,
+    "budget": 1,
+    "denoise_steps": 16,
+    "max_remasks": 1,
+    "extra_passes": 1,
+    "mask_rate": 0.5
+  }
+}

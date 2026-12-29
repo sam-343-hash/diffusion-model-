@@ -1,0 +1,3 @@
+train=13 mask=202: 10/12 records; completed cells persist in SQLite
+train=13 mask=202: 12/12 records; completed cells persist in SQLite
+completed train13_mask202_dev items=12 item_rows=300 position_rows=8500 wall_seconds=7.690
