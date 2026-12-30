@@ -14,6 +14,14 @@ def view(text, length=64):
     return text[:length]
 
 
+def corrupt_view(text, masked_positions):
+    corrupted = list(view(text))
+    for position in masked_positions:
+        if 0 <= position < len(corrupted):
+            corrupted[position] = MASK
+    return corrupted
+
+
 class CharacterNGram:
     def __init__(self, order, alpha=0.1, direction="left"):
         if order < 1 or alpha <= 0:
@@ -164,10 +172,7 @@ def evaluate(manifest_path, mask_path, output_path, mask_seed=202, position_path
             for pos in masked:
                 if pos >= len(text):
                     continue
-                corrupted = list(text)
-                for mpos in masked:
-                    if mpos < len(corrupted):
-                        corrupted[mpos] = MASK
+                corrupted = corrupt_view(record["text"], masked)
                 target = text[pos]
                 for name, model in models.items():
                     pred = " " if name == "always_space" else model.predict(corrupted, pos)

@@ -1,0 +1,22 @@
+always_space 8316 47167 0.1763097080586003 0.17411512403863888
+char_1gram 8316 47167 0.1763097080586003 0.17411512403863888
+char_2gram 10009 47167 0.2122034473254606 0.2086385137858371
+char_2gram_bidir 12184 47167 0.2583161956452605 0.25199732470743713
+char_3gram 11398 47167 0.24165200245934657 0.23775646992291538
+char_3gram_bidir 14635 47167 0.31028049271736596 0.30401342394705444
+char_5gram 12153 47167 0.2576589564738058 0.2541200726146743
+char_5gram_bidir 15857 47167 0.3361884368308351 0.33022965940548216
+majority_character 8316 47167 0.1763097080586003 0.17411512403863888
+real 153.01
+user 149.71
+sys 1.21
+rectionalCharacterNGram(n, alpha_map.get(f"char_{n}gram_bidir", default_alpha)).fit(train_texts) for n in (2, 3, 5)})
+  File "/private/tmp/bharatdlm-worktrees/research-benchmark-foundation/benchmarking/baselines/character_baselines.py", line 69, in fit
+    self.left.fit(texts)
+  File "/private/tmp/bharatdlm-worktrees/research-benchmark-foundation/benchmarking/baselines/character_baselines.py", line 37, in fit
+    self.context_counts[(n, context)][target] += 1
+KeyboardInterrupt
+time: command terminated abnormally
+real 13.02
+user 12.70
+sys 0.16

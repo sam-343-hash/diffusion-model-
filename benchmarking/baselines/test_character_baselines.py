@@ -3,7 +3,7 @@ import json
 import tempfile
 from pathlib import Path
 
-from character_baselines import BidirectionalCharacterNGram, CharacterNGram, MASK, load_alpha_map
+from character_baselines import BidirectionalCharacterNGram, CharacterNGram, MASK, corrupt_view, load_alpha_map
 
 
 class CharacterBaselineTests(unittest.TestCase):
@@ -18,6 +18,13 @@ class CharacterBaselineTests(unittest.TestCase):
     def test_right_context_changes_bidirectional_prediction(self):
         model = BidirectionalCharacterNGram(2).fit(["ax", "by", "by"])
         self.assertEqual(model.predict([MASK, "y"], 0), "b")
+
+    def test_hidden_target_value_cannot_change_prediction(self):
+        model = BidirectionalCharacterNGram(3).fit(["abc", "bbc", "abc"])
+        corrupted_left = corrupt_view("abc", [1])
+        corrupted_right = corrupt_view("axc", [1])
+        self.assertEqual(corrupted_left, corrupted_right)
+        self.assertEqual(model.predict(corrupted_left, 1), model.predict(corrupted_right, 1))
 
     def test_empty_training_is_rejected(self):
         with self.assertRaises(ValueError):
