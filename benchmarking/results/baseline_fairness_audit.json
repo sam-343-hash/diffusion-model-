@@ -1,0 +1,85 @@
+{
+  "manifest_content_sha256": "08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77",
+  "manifest_artifact_sha256": "661e99d01a24076c9a6429a79093774baf6311941a64dacc718339542f72b72d",
+  "test_records": 1686,
+  "alpha": 0.01,
+  "alpha_selection": "development split only",
+  "leakage_controls": [
+    "count fitting reads train rows only",
+    "all masked positions are replaced before model.predict",
+    "model.predict receives only corrupted view and position",
+    "test targets are read by evaluator after predictions for scoring"
+  ],
+  "cells": [
+    {
+      "mask_seed": 202,
+      "records": 1686,
+      "masked_positions": 47193,
+      "methods": 9,
+      "matched_training_seeds": [
+        13,
+        21,
+        42
+      ],
+      "model_view": "NFC(text)[:64] Unicode codepoints",
+      "ngram_5gram_visible_context": "up to four visible codepoints on each side",
+      "bharatdlm_view_context": "bidirectional attention over the 64-position view"
+    },
+    {
+      "mask_seed": 303,
+      "records": 1686,
+      "masked_positions": 47167,
+      "methods": 9,
+      "matched_training_seeds": [
+        13,
+        21,
+        42
+      ],
+      "model_view": "NFC(text)[:64] Unicode codepoints",
+      "ngram_5gram_visible_context": "up to four visible codepoints on each side",
+      "bharatdlm_view_context": "bidirectional attention over the 64-position view"
+    },
+    {
+      "mask_seed": 404,
+      "records": 1686,
+      "masked_positions": 47200,
+      "methods": 9,
+      "matched_training_seeds": [
+        13,
+        21,
+        42
+      ],
+      "model_view": "NFC(text)[:64] Unicode codepoints",
+      "ngram_5gram_visible_context": "up to four visible codepoints on each side",
+      "bharatdlm_view_context": "bidirectional attention over the 64-position view"
+    },
+    {
+      "mask_seed": 505,
+      "records": 1686,
+      "masked_positions": 47418,
+      "methods": 9,
+      "matched_training_seeds": [
+        13,
+        21,
+        42
+      ],
+      "model_view": "NFC(text)[:64] Unicode codepoints",
+      "ngram_5gram_visible_context": "up to four visible codepoints on each side",
+      "bharatdlm_view_context": "bidirectional attention over the 64-position view"
+    },
+    {
+      "mask_seed": 606,
+      "records": 1686,
+      "masked_positions": 47175,
+      "methods": 9,
+      "matched_training_seeds": [
+        13,
+        21,
+        42
+      ],
+      "model_view": "NFC(text)[:64] Unicode codepoints",
+      "ngram_5gram_visible_context": "up to four visible codepoints on each side",
+      "bharatdlm_view_context": "bidirectional attention over the 64-position view"
+    }
+  ]
+}

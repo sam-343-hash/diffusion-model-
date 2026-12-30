@@ -1,0 +1,18 @@
+{
+  "experiment_id": "v2-mask101-sanity-reproduction",
+  "git_commit": "c12da1374f6b056fe8cb50c6e72edd2354999455",
+  "manifest_sha256": "08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77",
+  "training_seeds": [
+    13,
+    21,
+    42
+  ],
+  "mask_seed": 101,
+  "test_records": 1686,
+  "positions_per_seed": 47308,
+  "mask_model_pairs_validated": true,
+  "outputs": [
+    "metrics.csv",
+    "v2_sanity_paired_positions.csv"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "experiment_id": "ngram-alpha-dev-grid-202",
+  "git_commit": "f8bf31bce038268dc27c3104717f7e89257928c3",
+  "manifest_sha256": "08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77",
+  "training_split_records": 30338,
+  "development_records": 1686,
+  "development_mask_seed": 202,
+  "alpha_grid": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "selection_metric": "unweighted mean of source-wise masked-position accuracy",
+  "selected_alpha_by_model": {
+    "char_1gram": 0.01,
+    "char_2gram": 0.01,
+    "char_3gram": 0.01,
+    "char_5gram": 0.01,
+    "char_2gram_bidir": 0.01,
+    "char_3gram_bidir": 0.01,
+    "char_5gram_bidir": 0.01
+  },
+  "test_used_for_selection": false,
+  "wall_seconds": 19.66,
+  "log": "benchmarking/results/dev-tuning-74a6fd7/success.log",
+  "result_csv": "benchmarking/results/dev-tuning-74a6fd7/tuning.csv"
+}

@@ -1,0 +1,25 @@
+{
+  "selection_metric": "unweighted mean of source-level dev masked-position accuracy",
+  "tie_break": "smallest alpha",
+  "alpha_grid": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "selected_alpha_by_model": {
+    "char_1gram": 0.01,
+    "char_2gram": 0.01,
+    "char_3gram": 0.01,
+    "char_5gram": 0.01,
+    "char_2gram_bidir": 0.01,
+    "char_3gram_bidir": 0.01,
+    "char_5gram_bidir": 0.01
+  },
+  "training_records": 30338,
+  "dev_records": 1686,
+  "test_used_for_tuning": false,
+  "mask_seed": 202
+}
+real 19.66
+user 19.34
+sys 0.20

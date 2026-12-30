@@ -49,3 +49,7 @@ The complete source package is also provided as `BharatDLM_research_paper_source
 ## Research implementation and benchmark evidence
 
 The paper directory is preserved. The actual BharatDLM implementation, frozen checkpoints, corrected manifests, v2/v3 result exports, run logs, audit reports, method traces, and source-group bootstrap analysis are in [bharatdlm-reproducibility/README.md](bharatdlm-reproducibility/README.md). CSV results are losslessly Zstandard-compressed with a restore script; see its result index and checksums.
+
+## Reproducibility milestone
+
+The current CPU clean-install and saved-checkpoint inference path is documented in [REPRODUCIBILITY.md](REPRODUCIBILITY.md), [INSTALLATION.md](INSTALLATION.md), and [RUN_MODEL_LOCALLY.md](RUN_MODEL_LOCALLY.md). Exact tested dependencies are pinned in [requirements-lock-py312.txt](requirements-lock-py312.txt). The full training and complete 15-cell benchmark were not rerun as part of this milestone.

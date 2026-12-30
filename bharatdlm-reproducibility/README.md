@@ -24,7 +24,7 @@ The package does not contain raw PHINC or IndicCorpV2 downloads. Dataset sources
 
 ## Environment
 
-The recorded experiments used macOS 26.6.2 arm64, Python 3.14.6, and PyTorch 2.14.1. CUDA and runtime MPS were unavailable; training and evaluation used CPU. The model has about 0.14 million parameters, character vocabulary size 305, and sequence length 64. The original requirements files specify torch>=2.14,<3.
+The recorded experiments used macOS 26.6.2 arm64, Python 3.14.6, and PyTorch 2.14.1. CUDA and runtime MPS were unavailable; training and evaluation used CPU. The model has about 0.14 million parameters, checkpoint vocabulary size 293 symbols total: 3 special symbols (`<pad>`, `<mask>`, `<unk>`) and 290 training-derived character symbols; sequence length 64. The model has no vocabulary truncation: `build_symbols` sorts the unique training characters and prepends the three special symbols. The token embedding and output layer both use all 293 symbols. Other historical checkpoints/configurations may have different vocabulary sizes; 305 is not the v3 seed-13 checkpoint vocabulary. The original requirements files specify torch>=2.14,<3.
 
 Create a fresh environment from this directory:
 

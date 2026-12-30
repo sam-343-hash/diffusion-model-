@@ -1,0 +1,27 @@
+test_bigram_backs_off_when_context_is_masked (test_character_baselines.CharacterBaselineTests.test_bigram_backs_off_when_context_is_masked) ... ok
+test_context_prediction_uses_training_counts (test_character_baselines.CharacterBaselineTests.test_context_prediction_uses_training_counts) ... ok
+test_empty_training_is_rejected (test_character_baselines.CharacterBaselineTests.test_empty_training_is_rejected) ... ok
+test_unigram_uses_training_only_and_smoothing (test_character_baselines.CharacterBaselineTests.test_unigram_uses_training_only_and_smoothing) ... ok
+test_auc_ties_use_half_credit (test_metric_validation.MetricValidationTests.test_auc_ties_use_half_credit) ... ok
+test_auroc_is_undefined_for_one_class (test_metric_validation.MetricValidationTests.test_auroc_is_undefined_for_one_class) ... ok
+test_deciles_have_deterministic_tie_order (test_metric_validation.MetricValidationTests.test_deciles_have_deterministic_tie_order) ... ok
+test_ece_and_brier_correctness_target (test_metric_validation.MetricValidationTests.test_ece_and_brier_correctness_target) ... ok
+test_error_detection_handles_empty_positive_class (test_metric_validation.MetricValidationTests.test_error_detection_handles_empty_positive_class) ... ok
+test_error_scores_and_labels_are_both_inverted (test_metric_validation.MetricValidationTests.test_error_scores_and_labels_are_both_inverted) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.015s
+
+OK
+test_alpha_map_reads_tuner_output_shape (test_character_baselines.CharacterBaselineTests.test_alpha_map_reads_tuner_output_shape) ... ok
+test_empty_training_is_rejected (test_character_baselines.CharacterBaselineTests.test_empty_training_is_rejected) ... ok
+test_left_ngram_backs_off_when_context_is_masked (test_character_baselines.CharacterBaselineTests.test_left_ngram_backs_off_when_context_is_masked) ... ok
+test_right_context_changes_bidirectional_prediction (test_character_baselines.CharacterBaselineTests.test_right_context_changes_bidirectional_prediction) ... ok
+test_unigram_uses_training_only (test_character_baselines.CharacterBaselineTests.test_unigram_uses_training_only) ... ok
+test_duplicate_method_position_is_rejected (test_paired_metrics.PairedMetricsTests.test_duplicate_method_position_is_rejected) ... ok
+test_paired_counts_preserve_common_positions (test_paired_metrics.PairedMetricsTests.test_paired_counts_preserve_common_positions) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.003s
+
+OK

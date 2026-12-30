@@ -1,0 +1,7 @@
+# Experiment status
+
+Branch: `codex/research-benchmark-foundation`. This milestone includes the actual source audit, corrected confidence/error-detection metrics across 15 v3 cells, regression tests, fixed left and bidirectional n-gram baselines, dev-only alpha tuning, one mask-202 test benchmark with exact baseline predictions and paired correctness outcomes, professional research notes, and a CSV-backed static dashboard.
+
+The baseline experiment uses train-only counts and the corrected manifest. The dev alpha grid was `{0.01, 0.1, 1.0}` and selected 0.01 for all n-gram variants. It has one masking seed and reuses the already-inspected held-out records; all test metrics are exploratory. One preliminary attempted tuned run passed a nested alpha config to an evaluator that only accepted flat maps, fell back to 0.1 and is explicitly retained as invalid for tuned analysis. A parser fix and regression test were committed before the corrected run. New output directories do not overwrite historical experiments.
+
+Not completed: dev tuning, all-mask n-gram runs, new source-group-disjoint confirmatory set, actual neural checkpoint reevaluation (PyTorch missing), causal next-character evaluation, Transformer/MDLM baselines, context/objective experiments, human-validated akshara segmentation, synthetic restoration validation, source-group inference for the new n-gram comparison, flow-matching implementation, exact-string BharatDLM metrics and a live web server. No large neural training was launched.
